@@ -1,7 +1,5 @@
 # Azure VM pricing & specs dataset
 
-[![vdionisopoulos/azure-vm-pricing MCP server](https://glama.ai/mcp/servers/vdionisopoulos/azure-vm-pricing/badges/score.svg)](https://glama.ai/mcp/servers/vdionisopoulos/azure-vm-pricing)
-
 Every Azure virtual machine size with its specs and **USD list prices in 24 regions**: Linux and Windows pay as you go, 1- and 3-year reservations, and 1- and 3-year savings plans. Refreshed **every Monday** and published as plain JSON and CSV.
 
 This is the data behind [cld2day.com/tools/azure-vm](https://cld2day.com/tools/azure-vm), the [Azure VM size finder](https://cld2day.com/tools/azurevmsizefinder) and the [Azure VM cost calculator](https://cld2day.com/tools/azurevmpricecompare).
