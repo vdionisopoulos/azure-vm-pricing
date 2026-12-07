@@ -6,7 +6,10 @@ import { z } from "zod";
 import { describeSize, estimateCost, findSizes, indexCatalog, priceChanges, WORKLOADS } from "./src/catalog.js";
 import { loadCatalog, loadChanges } from "./src/data.js";
 
-const server = new McpServer({ name: "azure-vm-pricing", version: "0.1.4" });
+const VERSION = "0.2.0";
+const SITE = process.env.AZURE_VM_PRICING_SITE_URL || "https://cld2day.com";
+
+const server = new McpServer({ name: "azure-vm-pricing", version: VERSION });
 
 let index;
 async function idx() {
@@ -27,7 +30,7 @@ async function provenance() {
 
 async function reply(result) {
   const body = { ...result, dataSource: await provenance() };
-  return { content: [{ type: "text", text: JSON.stringify(body, null, 2) }] };
+  return { content: [{ type: "text", text: JSON.stringify(body, null, 2) }], structuredContent: body };
 }
 
 function fail(err) {
@@ -44,7 +47,7 @@ const run = (fn) => async (args) => {
 
 const region = z.string().optional().describe("Azure region, e.g. westeurope or \"West Europe\". Omit to use each size's cheapest region.");
 const os = z.enum(["linux", "windows"]).optional().describe("Operating system for pay-as-you-go prices. Default linux.");
-const readOnly = { readOnlyHint: true, openWorldHint: false };
+const readOnly = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 
 server.registerTool("find_vm_sizes", {
   title: "Find Azure VM sizes",
@@ -114,5 +117,39 @@ server.registerTool("get_price_changes", {
   if (!log?.reports?.length) return { message: "No weekly report published yet." };
   return { reports: priceChanges(log, await idx(), a.weeks) };
 }));
+
+// AWS prices are not in the open dataset, so this tool asks the cld2day API (same engine as the hosted server).
+server.registerTool("compare_azure_aws", {
+  title: "Compare Azure and AWS",
+  description: "Azure vs AWS for one VM requirement: the cheapest Azure VM size and the cheapest AWS EC2 instance type with at least the given vCPUs "
+    + "and memory in a pair of nearby regions, monthly USD list prices side by side (pay as you go / On-Demand and 3-year reserved), "
+    + "which cloud is cheaper and by how much. Intel/AMD only unless include_arm is true.",
+  inputSchema: {
+    vcpus: z.number().int().min(1).max(1024).describe("Minimum vCPUs."),
+    memory_gib: z.number().positive().max(32768).describe("Minimum memory in GiB."),
+    os,
+    region: z.string().optional().describe("AWS region code (e.g. eu-central-1), its paired Azure region (e.g. germanywestcentral) or the city. Default us-east-1 (Azure eastus)."),
+    include_arm: z.boolean().optional().describe("Also consider Arm sizes (AWS Graviton, Azure Cobalt/Ampere). Default false."),
+  },
+  annotations: readOnly,
+}, async (a) => {
+  try {
+    const q = new URLSearchParams({ vcpu: String(a.vcpus), memory: String(a.memory_gib), os: a.os ?? "linux", arm: String(a.include_arm ?? false) });
+    if (a.region) q.set("region", a.region);
+    const res = await fetch(`${SITE}/api/compare/azure-vs-aws?${q}`, {
+      headers: { "User-Agent": `azure-vm-pricing-mcp/${VERSION}`, Accept: "application/json" },
+      signal: AbortSignal.timeout(15000),
+    });
+    const body = await res.json().catch(() => null);
+    if (!res.ok) {
+      if (res.status === 429) throw new Error("Too many requests to cld2day.com. Wait a minute and try again.");
+      throw new Error(body?.error || `cld2day.com answered HTTP ${res.status}.`);
+    }
+    return { content: [{ type: "text", text: JSON.stringify(body, null, 2) }], structuredContent: body };
+  } catch (err) {
+    if (err?.name === "TimeoutError") return fail(new Error("cld2day.com did not answer within 15 seconds. Try again."));
+    return fail(err);
+  }
+});
 
 await server.connect(new StdioServerTransport());

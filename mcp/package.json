@@ -1,7 +1,7 @@
 {
   "name": "azure-vm-pricing-mcp",
   "mcpName": "io.github.vdionisopoulos/azure-vm-pricing",
-  "version": "0.1.4",
+  "version": "0.2.0",
   "description": "MCP server for Azure VM sizes and prices: find the cheapest VM for your requirements, estimate monthly cost with reservations, compare sizes and regions. Weekly data from cld2day.com.",
   "type": "module",
   "bin": {

@@ -1,172 +1,172 @@
 size,region,region_name,category,series,vcpus,memory_gib,gpus,arch,temp_disk_gib,linux_payg_hourly,windows_payg_hourly,reserved_1y_hourly,reserved_3y_hourly,savings_plan_1y_hourly,savings_plan_3y_hourly
-Standard_A1_v2,australiaeast,Australia East,General purpose,Av2,1,2.0,0,x64,10,0.05,0.076,,,0.03458,0.023835
-Standard_A1_v2,brazilsouth,Brazil South,General purpose,Av2,1,2.0,0,x64,10,0.061,0.092,,,0.04636,0.03355
-Standard_A1_v2,canadacentral,Canada Central,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,,,0.03268,0.02365
-Standard_A1_v2,centralindia,Central India,General purpose,Av2,1,2.0,0,x64,10,0.047,0.07,,,0.034136,0.022579
-Standard_A1_v2,centralus,Central US,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,,,0.029068,0.01935
-Standard_A1_v2,eastasia,East Asia,General purpose,Av2,1,2.0,0,x64,10,0.05,0.076,,,0.038,0.0275
-Standard_A1_v2,eastus,East US,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,,,0.029072,0.01938
-Standard_A1_v2,eastus2,East US 2,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,,,0.029072,0.01938
-Standard_A1_v2,francecentral,France Central,General purpose,Av2,1,2.0,0,x64,10,0.05,0.076,,,0.038,0.0275
-Standard_A1_v2,germanywestcentral,Germany West Central,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,,,0.030656,0.021955
-Standard_A1_v2,italynorth,Italy North,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,,,0.030656,0.021955
-Standard_A1_v2,japaneast,Japan East,General purpose,Av2,1,2.0,0,x64,10,0.054,0.081,,,0.04104,0.0297
-Standard_A1_v2,koreacentral,Korea Central,General purpose,Av2,1,2.0,0,x64,10,0.049,0.081,,,0.03724,0.02695
-Standard_A1_v2,northeurope,North Europe,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,,,0.030078,0.021984
-Standard_A1_v2,polandcentral,Poland Central,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,,,,
-Standard_A1_v2,southcentralus,South Central US,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,,,0.02967,0.02021
-Standard_A1_v2,southeastasia,Southeast Asia,General purpose,Av2,1,2.0,0,x64,10,0.045,0.068,,,0.032634,0.021532
+Standard_A1_v2,australiaeast,Australia East,General purpose,Av2,1,2.0,0,x64,10,0.05,0.076,0.029452,0.018988,0.03458,0.023835
+Standard_A1_v2,brazilsouth,Brazil South,General purpose,Av2,1,2.0,0,x64,10,0.061,0.092,0.035959,0.023174,0.04636,0.03355
+Standard_A1_v2,canadacentral,Canada Central,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,0.025342,0.016324,0.03268,0.02365
+Standard_A1_v2,centralindia,Central India,General purpose,Av2,1,2.0,0,x64,10,0.047,0.07,0.02774,0.017846,0.034136,0.022579
+Standard_A1_v2,centralus,Central US,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,0.025342,0.016324,0.029068,0.01935
+Standard_A1_v2,eastasia,East Asia,General purpose,Av2,1,2.0,0,x64,10,0.05,0.076,0.029452,0.018988,0.038,0.0275
+Standard_A1_v2,eastus,East US,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,0.025342,0.016324,0.029072,0.01938
+Standard_A1_v2,eastus2,East US 2,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,0.025342,0.016324,0.029072,0.01938
+Standard_A1_v2,francecentral,France Central,General purpose,Av2,1,2.0,0,x64,10,0.05,0.076,0.029452,0.018988,0.038,0.0275
+Standard_A1_v2,germanywestcentral,Germany West Central,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,0.024201,0.015563,0.030656,0.021955
+Standard_A1_v2,italynorth,Italy North,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,0.024201,0.015563,0.030656,0.021955
+Standard_A1_v2,japaneast,Japan East,General purpose,Av2,1,2.0,0,x64,10,0.054,0.081,0.031849,0.02051,0.04104,0.0297
+Standard_A1_v2,koreacentral,Korea Central,General purpose,Av2,1,2.0,0,x64,10,0.049,0.081,0.028881,0.018607,0.03724,0.02695
+Standard_A1_v2,northeurope,North Europe,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,0.024201,0.015563,0.030078,0.021984
+Standard_A1_v2,polandcentral,Poland Central,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,0.024201,0.015563,,
+Standard_A1_v2,southcentralus,South Central US,General purpose,Av2,1,2.0,0,x64,10,0.043,0.065,0.025342,0.016324,0.02967,0.02021
+Standard_A1_v2,southeastasia,Southeast Asia,General purpose,Av2,1,2.0,0,x64,10,0.045,0.068,0.026598,0.017085,0.032634,0.021532
 Standard_A1_v2,swedencentral,Sweden Central,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,,,0.03116,0.02255
-Standard_A1_v2,switzerlandnorth,Switzerland North,General purpose,Av2,1,2.0,0,x64,10,0.0451,0.0911,,,0.034276,0.024805
-Standard_A1_v2,uaenorth,UAE North,General purpose,Av2,1,2.0,0,x64,10,0.0432,0.0892,,,0.032832,0.02376
-Standard_A1_v2,uksouth,UK South,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,,,0.03116,0.02255
-Standard_A1_v2,westeurope,West Europe,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,,,0.030656,0.021955
-Standard_A1_v2,westus2,West US 2,General purpose,Av2,1,2.0,0,x64,10,0.036,0.054,,,0.02434,0.016225
-Standard_A1_v2,westus3,West US 3,General purpose,Av2,1,2.0,0,x64,10,0.036,0.054,,,0.02434,0.016225
-Standard_A2_v2,australiaeast,Australia East,General purpose,Av2,2,4.0,0,x64,20,0.105,0.159,,,0.072618,0.050054
-Standard_A2_v2,brazilsouth,Brazil South,General purpose,Av2,2,4.0,0,x64,20,0.128,0.193,,,0.09728,0.0704
-Standard_A2_v2,canadacentral,Canada Central,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,,,0.068628,0.049665
-Standard_A2_v2,centralindia,Central India,General purpose,Av2,2,4.0,0,x64,20,0.098,0.147,,,0.071177,0.047079
-Standard_A2_v2,centralus,Central US,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,,,0.061043,0.040635
-Standard_A2_v2,eastasia,East Asia,General purpose,Av2,2,4.0,0,x64,20,0.105,0.159,,,0.0798,0.05775
-Standard_A2_v2,eastus,East US,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,,,0.061052,0.040698
-Standard_A2_v2,eastus2,East US 2,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,,,0.061052,0.040698
-Standard_A2_v2,francecentral,France Central,General purpose,Av2,2,4.0,0,x64,20,0.105,0.159,,,0.0798,0.05775
-Standard_A2_v2,germanywestcentral,Germany West Central,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,,,0.064377,0.046107
-Standard_A2_v2,italynorth,Italy North,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,,,0.064377,0.046107
-Standard_A2_v2,japaneast,Japan East,General purpose,Av2,2,4.0,0,x64,20,0.113,0.17,,,0.08588,0.06215
-Standard_A2_v2,koreacentral,Korea Central,General purpose,Av2,2,4.0,0,x64,20,0.102,0.17,,,0.07752,0.0561
-Standard_A2_v2,northeurope,North Europe,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,,,0.063163,0.046167
-Standard_A2_v2,polandcentral,Poland Central,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,,,,
-Standard_A2_v2,southcentralus,South Central US,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,,,0.062307,0.042441
-Standard_A2_v2,southeastasia,Southeast Asia,General purpose,Av2,2,4.0,0,x64,20,0.0945,0.142,,,0.068531,0.045218
+Standard_A1_v2,switzerlandnorth,Switzerland North,General purpose,Av2,1,2.0,0,x64,10,0.0451,0.0911,0.026598,0.017123,0.034276,0.024805
+Standard_A1_v2,uaenorth,UAE North,General purpose,Av2,1,2.0,0,x64,10,0.0432,0.0892,0.025457,0.0164,0.032832,0.02376
+Standard_A1_v2,uksouth,UK South,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,0.024201,0.015563,0.03116,0.02255
+Standard_A1_v2,westeurope,West Europe,General purpose,Av2,1,2.0,0,x64,10,0.041,0.062,0.024201,0.015563,0.030656,0.021955
+Standard_A1_v2,westus2,West US 2,General purpose,Av2,1,2.0,0,x64,10,0.036,0.054,0.021233,0.013699,0.02434,0.016225
+Standard_A1_v2,westus3,West US 3,General purpose,Av2,1,2.0,0,x64,10,0.036,0.054,0.021233,0.013699,0.02434,0.016225
+Standard_A2_v2,australiaeast,Australia East,General purpose,Av2,2,4.0,0,x64,20,0.105,0.159,0.061986,0.039916,0.072618,0.050054
+Standard_A2_v2,brazilsouth,Brazil South,General purpose,Av2,2,4.0,0,x64,20,0.128,0.193,0.075571,0.04863,0.09728,0.0704
+Standard_A2_v2,canadacentral,Canada Central,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,0.053311,0.034323,0.068628,0.049665
+Standard_A2_v2,centralindia,Central India,General purpose,Av2,2,4.0,0,x64,20,0.098,0.147,0.057877,0.037253,0.071177,0.047079
+Standard_A2_v2,centralus,Central US,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,0.053311,0.034323,0.061043,0.040635
+Standard_A2_v2,eastasia,East Asia,General purpose,Av2,2,4.0,0,x64,20,0.105,0.159,0.061986,0.039916,0.0798,0.05775
+Standard_A2_v2,eastus,East US,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,0.053311,0.034323,0.061052,0.040698
+Standard_A2_v2,eastus2,East US 2,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,0.053311,0.034323,0.061052,0.040698
+Standard_A2_v2,francecentral,France Central,General purpose,Av2,2,4.0,0,x64,20,0.105,0.159,0.061986,0.039916,0.0798,0.05775
+Standard_A2_v2,germanywestcentral,Germany West Central,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,0.050799,0.032725,0.064377,0.046107
+Standard_A2_v2,italynorth,Italy North,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,0.050799,0.032725,0.064377,0.046107
+Standard_A2_v2,japaneast,Japan East,General purpose,Av2,2,4.0,0,x64,20,0.113,0.17,0.066667,0.042922,0.08588,0.06215
+Standard_A2_v2,koreacentral,Korea Central,General purpose,Av2,2,4.0,0,x64,20,0.102,0.17,0.06016,0.038775,0.07752,0.0561
+Standard_A2_v2,northeurope,North Europe,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,0.050799,0.032725,0.063163,0.046167
+Standard_A2_v2,polandcentral,Poland Central,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,0.050799,0.032725,,
+Standard_A2_v2,southcentralus,South Central US,General purpose,Av2,2,4.0,0,x64,20,0.0903,0.136,0.053311,0.034323,0.062307,0.042441
+Standard_A2_v2,southeastasia,Southeast Asia,General purpose,Av2,2,4.0,0,x64,20,0.0945,0.142,0.055708,0.035921,0.068531,0.045218
 Standard_A2_v2,swedencentral,Sweden Central,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,,,0.065436,0.047355
-Standard_A2_v2,switzerlandnorth,Switzerland North,General purpose,Av2,2,4.0,0,x64,20,0.0947,0.187,,,0.071972,0.052085
-Standard_A2_v2,uaenorth,UAE North,General purpose,Av2,2,4.0,0,x64,20,0.0907,0.183,,,0.068932,0.049885
-Standard_A2_v2,uksouth,UK South,General purpose,Av2,2,4.0,0,x64,20,0.087,0.13,,,0.06612,0.04785
-Standard_A2_v2,westeurope,West Europe,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,,,0.064377,0.046107
-Standard_A2_v2,westus2,West US 2,General purpose,Av2,2,4.0,0,x64,20,0.0756,0.113,,,0.051113,0.034073
-Standard_A2_v2,westus3,West US 3,General purpose,Av2,2,4.0,0,x64,20,0.076,0.113,,,0.051384,0.034253
-Standard_A2m_v2,australiaeast,Australia East,General purpose,Amv2,2,16.0,0,x64,20,0.138,0.225,,,0.095441,0.065785
-Standard_A2m_v2,brazilsouth,Brazil South,General purpose,Amv2,2,16.0,0,x64,20,0.168,0.26,,,0.12768,0.0924
-Standard_A2m_v2,canadacentral,Canada Central,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.195,,,0.09044,0.06545
-Standard_A2m_v2,centralindia,Central India,General purpose,Amv2,2,16.0,0,x64,20,0.13,0.222,,,0.094419,0.062452
-Standard_A2m_v2,centralus,Central US,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.195,,,0.080444,0.05355
-Standard_A2m_v2,eastasia,East Asia,General purpose,Amv2,2,16.0,0,x64,20,0.138,0.23,,,0.10488,0.0759
-Standard_A2m_v2,eastus,East US,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.18,,,0.080456,0.053633
-Standard_A2m_v2,eastus2,East US 2,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.18,,,0.080456,0.053633
-Standard_A2m_v2,francecentral,France Central,General purpose,Amv2,2,16.0,0,x64,20,0.138,0.23,,,0.10488,0.0759
-Standard_A2m_v2,germanywestcentral,Germany West Central,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,,,0.08449,0.060512
-Standard_A2m_v2,italynorth,Italy North,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,,,0.08449,0.060512
-Standard_A2m_v2,japaneast,Japan East,General purpose,Amv2,2,16.0,0,x64,20,0.149,0.233,,,0.11324,0.08195
-Standard_A2m_v2,koreacentral,Korea Central,General purpose,Amv2,2,16.0,0,x64,20,0.133,0.22,,,0.10108,0.07315
-Standard_A2m_v2,northeurope,North Europe,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.205,,,0.082897,0.060591
-Standard_A2m_v2,polandcentral,Poland Central,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,,,,
-Standard_A2m_v2,southcentralus,South Central US,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.188,,,0.08211,0.05593
-Standard_A2m_v2,southeastasia,Southeast Asia,General purpose,Amv2,2,16.0,0,x64,20,0.124,0.203,,,0.089925,0.059334
+Standard_A2_v2,switzerlandnorth,Switzerland North,General purpose,Av2,2,4.0,0,x64,20,0.0947,0.187,0.055822,0.035997,0.071972,0.052085
+Standard_A2_v2,uaenorth,UAE North,General purpose,Av2,2,4.0,0,x64,20,0.0907,0.183,0.053539,0.034475,0.068932,0.049885
+Standard_A2_v2,uksouth,UK South,General purpose,Av2,2,4.0,0,x64,20,0.087,0.13,0.05137,0.033067,0.06612,0.04785
+Standard_A2_v2,westeurope,West Europe,General purpose,Av2,2,4.0,0,x64,20,0.0861,0.13,0.050799,0.032725,0.064377,0.046107
+Standard_A2_v2,westus2,West US 2,General purpose,Av2,2,4.0,0,x64,20,0.0756,0.113,0.044635,0.028729,0.051113,0.034073
+Standard_A2_v2,westus3,West US 3,General purpose,Av2,2,4.0,0,x64,20,0.076,0.113,0.044863,0.028881,0.051384,0.034253
+Standard_A2m_v2,australiaeast,Australia East,General purpose,Amv2,2,16.0,0,x64,20,0.138,0.225,0.081393,0.052435,0.095441,0.065785
+Standard_A2m_v2,brazilsouth,Brazil South,General purpose,Amv2,2,16.0,0,x64,20,0.168,0.26,0.099087,0.063851,0.12768,0.0924
+Standard_A2m_v2,canadacentral,Canada Central,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.195,0.070205,0.045205,0.09044,0.06545
+Standard_A2m_v2,centralindia,Central India,General purpose,Amv2,2,16.0,0,x64,20,0.13,0.222,0.076712,0.049391,0.094419,0.062452
+Standard_A2m_v2,centralus,Central US,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.195,0.070205,0.045205,0.080444,0.05355
+Standard_A2m_v2,eastasia,East Asia,General purpose,Amv2,2,16.0,0,x64,20,0.138,0.23,0.081393,0.052435,0.10488,0.0759
+Standard_A2m_v2,eastus,East US,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.18,0.070205,0.045205,0.080456,0.053633
+Standard_A2m_v2,eastus2,East US 2,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.18,0.070205,0.045205,0.080456,0.053633
+Standard_A2m_v2,francecentral,France Central,General purpose,Amv2,2,16.0,0,x64,20,0.138,0.23,0.081393,0.052435,0.10488,0.0759
+Standard_A2m_v2,germanywestcentral,Germany West Central,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,0.066667,0.042922,0.08449,0.060512
+Standard_A2m_v2,italynorth,Italy North,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,0.066667,0.042922,0.08449,0.060512
+Standard_A2m_v2,japaneast,Japan East,General purpose,Amv2,2,16.0,0,x64,20,0.149,0.233,0.0879,0.056621,0.11324,0.08195
+Standard_A2m_v2,koreacentral,Korea Central,General purpose,Amv2,2,16.0,0,x64,20,0.133,0.22,0.078425,0.050533,0.10108,0.07315
+Standard_A2m_v2,northeurope,North Europe,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.205,0.066667,0.042922,0.082897,0.060591
+Standard_A2m_v2,polandcentral,Poland Central,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,0.066667,0.042922,,
+Standard_A2m_v2,southcentralus,South Central US,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.188,0.070205,0.045205,0.08211,0.05593
+Standard_A2m_v2,southeastasia,Southeast Asia,General purpose,Amv2,2,16.0,0,x64,20,0.124,0.203,0.073174,0.047108,0.089925,0.059334
 Standard_A2m_v2,swedencentral,Sweden Central,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,,,0.08588,0.06215
-Standard_A2m_v2,switzerlandnorth,Switzerland North,General purpose,Amv2,2,16.0,0,x64,20,0.124,0.216,,,0.09424,0.0682
-Standard_A2m_v2,uaenorth,UAE North,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.211,,,0.09044,0.06545
-Standard_A2m_v2,uksouth,UK South,General purpose,Amv2,2,16.0,0,x64,20,0.124,0.188,,,0.09424,0.0682
-Standard_A2m_v2,westeurope,West Europe,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,,,0.08449,0.060512
-Standard_A2m_v2,westus2,West US 2,General purpose,Amv2,2,16.0,0,x64,20,0.099,0.15,,,0.066934,0.044619
-Standard_A2m_v2,westus3,West US 3,General purpose,Amv2,2,16.0,0,x64,20,0.099,0.15,,,0.066934,0.044619
-Standard_A4_v2,australiaeast,Australia East,General purpose,Av2,4,8.0,0,x64,40,0.222,0.333,,,0.153535,0.105827
-Standard_A4_v2,brazilsouth,Brazil South,General purpose,Av2,4,8.0,0,x64,40,0.27,0.405,,,0.2052,0.1485
-Standard_A4_v2,canadacentral,Canada Central,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,,,0.14516,0.10505
-Standard_A4_v2,centralindia,Central India,General purpose,Av2,4,8.0,0,x64,40,0.206,0.31,,,0.149618,0.098962
-Standard_A4_v2,centralus,Central US,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,,,0.129116,0.08595
-Standard_A4_v2,eastasia,East Asia,General purpose,Av2,4,8.0,0,x64,40,0.222,0.333,,,0.16872,0.1221
-Standard_A4_v2,eastus,East US,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,,,0.129135,0.086084
-Standard_A4_v2,eastus2,East US 2,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,,,0.129135,0.086084
-Standard_A4_v2,francecentral,France Central,General purpose,Av2,4,8.0,0,x64,40,0.222,0.333,,,0.16872,0.1221
-Standard_A4_v2,germanywestcentral,Germany West Central,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,,,0.136081,0.097461
-Standard_A4_v2,italynorth,Italy North,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,,,0.136081,0.097461
-Standard_A4_v2,japaneast,Japan East,General purpose,Av2,4,8.0,0,x64,40,0.238,0.357,,,0.18088,0.1309
-Standard_A4_v2,koreacentral,Korea Central,General purpose,Av2,4,8.0,0,x64,40,0.214,0.356,,,0.16264,0.1177
-Standard_A4_v2,northeurope,North Europe,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,,,0.133515,0.097588
-Standard_A4_v2,polandcentral,Poland Central,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,,,,
-Standard_A4_v2,southcentralus,South Central US,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,,,0.13179,0.08977
-Standard_A4_v2,southeastasia,Southeast Asia,General purpose,Av2,4,8.0,0,x64,40,0.198,0.298,,,0.14359,0.094743
+Standard_A2m_v2,switzerlandnorth,Switzerland North,General purpose,Amv2,2,16.0,0,x64,20,0.124,0.216,0.073174,0.047108,0.09424,0.0682
+Standard_A2m_v2,uaenorth,UAE North,General purpose,Amv2,2,16.0,0,x64,20,0.119,0.211,0.070205,0.045205,0.09044,0.06545
+Standard_A2m_v2,uksouth,UK South,General purpose,Amv2,2,16.0,0,x64,20,0.124,0.188,0.073174,0.047108,0.09424,0.0682
+Standard_A2m_v2,westeurope,West Europe,General purpose,Amv2,2,16.0,0,x64,20,0.113,0.188,0.066667,0.042922,0.08449,0.060512
+Standard_A2m_v2,westus2,West US 2,General purpose,Amv2,2,16.0,0,x64,20,0.099,0.15,0.058447,0.037633,0.066934,0.044619
+Standard_A2m_v2,westus3,West US 3,General purpose,Amv2,2,16.0,0,x64,20,0.099,0.15,0.058447,0.037633,0.066934,0.044619
+Standard_A4_v2,australiaeast,Australia East,General purpose,Av2,4,8.0,0,x64,40,0.222,0.333,0.130936,0.084361,0.153535,0.105827
+Standard_A4_v2,brazilsouth,Brazil South,General purpose,Av2,4,8.0,0,x64,40,0.27,0.405,0.159247,0.102588,0.2052,0.1485
+Standard_A4_v2,canadacentral,Canada Central,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,0.112671,0.072565,0.14516,0.10505
+Standard_A4_v2,centralindia,Central India,General purpose,Av2,4,8.0,0,x64,40,0.206,0.31,0.121575,0.078272,0.149618,0.098962
+Standard_A4_v2,centralus,Central US,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,0.112671,0.072565,0.129116,0.08595
+Standard_A4_v2,eastasia,East Asia,General purpose,Av2,4,8.0,0,x64,40,0.222,0.333,0.130936,0.084361,0.16872,0.1221
+Standard_A4_v2,eastus,East US,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,0.112671,0.072565,0.129135,0.086084
+Standard_A4_v2,eastus2,East US 2,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,0.112671,0.072565,0.129135,0.086084
+Standard_A4_v2,francecentral,France Central,General purpose,Av2,4,8.0,0,x64,40,0.222,0.333,0.130936,0.084361,0.16872,0.1221
+Standard_A4_v2,germanywestcentral,Germany West Central,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,0.10742,0.069178,0.136081,0.097461
+Standard_A4_v2,italynorth,Italy North,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,0.10742,0.069178,0.136081,0.097461
+Standard_A4_v2,japaneast,Japan East,General purpose,Av2,4,8.0,0,x64,40,0.238,0.357,0.140411,0.090449,0.18088,0.1309
+Standard_A4_v2,koreacentral,Korea Central,General purpose,Av2,4,8.0,0,x64,40,0.214,0.356,0.126256,0.081317,0.16264,0.1177
+Standard_A4_v2,northeurope,North Europe,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,0.10742,0.069178,0.133515,0.097588
+Standard_A4_v2,polandcentral,Poland Central,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,0.10742,0.069178,,
+Standard_A4_v2,southcentralus,South Central US,General purpose,Av2,4,8.0,0,x64,40,0.191,0.286,0.112671,0.072565,0.13179,0.08977
+Standard_A4_v2,southeastasia,Southeast Asia,General purpose,Av2,4,8.0,0,x64,40,0.198,0.298,0.116781,0.075228,0.14359,0.094743
 Standard_A4_v2,swedencentral,Sweden Central,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,,,0.13832,0.1001
-Standard_A4_v2,switzerlandnorth,Switzerland North,General purpose,Av2,4,8.0,0,x64,40,0.197,0.381,,,0.14972,0.10835
-Standard_A4_v2,uaenorth,UAE North,General purpose,Av2,4,8.0,0,x64,40,0.191,0.375,,,0.14516,0.10505
-Standard_A4_v2,uksouth,UK South,General purpose,Av2,4,8.0,0,x64,40,0.183,0.274,,,0.13908,0.10065
-Standard_A4_v2,westeurope,West Europe,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,,,0.136081,0.097461
-Standard_A4_v2,westus2,West US 2,General purpose,Av2,4,8.0,0,x64,40,0.159,0.238,,,0.1075,0.071661
-Standard_A4_v2,westus3,West US 3,General purpose,Av2,4,8.0,0,x64,40,0.159,0.238,,,0.1075,0.071661
-Standard_A4m_v2,australiaeast,Australia East,General purpose,Amv2,4,32.0,0,x64,40,0.276,0.46,,,0.190882,0.131569
-Standard_A4m_v2,brazilsouth,Brazil South,General purpose,Amv2,4,32.0,0,x64,40,0.337,0.521,,,0.25612,0.18535
-Standard_A4m_v2,canadacentral,Canada Central,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.41,,,0.18012,0.13035
-Standard_A4m_v2,centralindia,Central India,General purpose,Amv2,4,32.0,0,x64,40,0.259,0.443,,,0.188112,0.124424
-Standard_A4m_v2,centralus,Central US,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.41,,,0.160212,0.10665
-Standard_A4m_v2,eastasia,East Asia,General purpose,Amv2,4,32.0,0,x64,40,0.276,0.46,,,0.20976,0.1518
-Standard_A4m_v2,eastus,East US,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.36,,,0.160236,0.106816
-Standard_A4m_v2,eastus2,East US 2,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.378,,,0.160236,0.106816
-Standard_A4m_v2,francecentral,France Central,General purpose,Amv2,4,32.0,0,x64,40,0.276,0.46,,,0.20976,0.1518
-Standard_A4m_v2,germanywestcentral,Germany West Central,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,,,0.16898,0.121023
-Standard_A4m_v2,italynorth,Italy North,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,,,0.16898,0.121023
-Standard_A4m_v2,japaneast,Japan East,General purpose,Amv2,4,32.0,0,x64,40,0.298,0.482,,,0.22648,0.1639
-Standard_A4m_v2,koreacentral,Korea Central,General purpose,Amv2,4,32.0,0,x64,40,0.27,0.454,,,0.2052,0.1485
-Standard_A4m_v2,northeurope,North Europe,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.41,,,0.165794,0.121181
-Standard_A4m_v2,polandcentral,Poland Central,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,,,,
-Standard_A4m_v2,southcentralus,South Central US,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.375,,,0.16353,0.11139
-Standard_A4m_v2,southeastasia,Southeast Asia,General purpose,Amv2,4,32.0,0,x64,40,0.248,0.425,,,0.17985,0.118668
+Standard_A4_v2,switzerlandnorth,Switzerland North,General purpose,Av2,4,8.0,0,x64,40,0.197,0.381,0.11621,0.074848,0.14972,0.10835
+Standard_A4_v2,uaenorth,UAE North,General purpose,Av2,4,8.0,0,x64,40,0.191,0.375,0.112671,0.072565,0.14516,0.10505
+Standard_A4_v2,uksouth,UK South,General purpose,Av2,4,8.0,0,x64,40,0.183,0.274,0.107991,0.069559,0.13908,0.10065
+Standard_A4_v2,westeurope,West Europe,General purpose,Av2,4,8.0,0,x64,40,0.182,0.274,0.10742,0.069178,0.136081,0.097461
+Standard_A4_v2,westus2,West US 2,General purpose,Av2,4,8.0,0,x64,40,0.159,0.238,0.093836,0.060426,0.1075,0.071661
+Standard_A4_v2,westus3,West US 3,General purpose,Av2,4,8.0,0,x64,40,0.159,0.238,0.093836,0.060426,0.1075,0.071661
+Standard_A4m_v2,australiaeast,Australia East,General purpose,Amv2,4,32.0,0,x64,40,0.276,0.46,0.162785,0.104871,0.190882,0.131569
+Standard_A4m_v2,brazilsouth,Brazil South,General purpose,Amv2,4,32.0,0,x64,40,0.337,0.521,0.198858,0.128044,0.25612,0.18535
+Standard_A4m_v2,canadacentral,Canada Central,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.41,0.13984,0.090068,0.18012,0.13035
+Standard_A4m_v2,centralindia,Central India,General purpose,Amv2,4,32.0,0,x64,40,0.259,0.443,0.152854,0.098402,0.188112,0.124424
+Standard_A4m_v2,centralus,Central US,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.41,0.13984,0.090068,0.160212,0.10665
+Standard_A4m_v2,eastasia,East Asia,General purpose,Amv2,4,32.0,0,x64,40,0.276,0.46,0.162785,0.104871,0.20976,0.1518
+Standard_A4m_v2,eastus,East US,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.36,0.13984,0.090068,0.160236,0.106816
+Standard_A4m_v2,eastus2,East US 2,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.378,0.13984,0.090068,0.160236,0.106816
+Standard_A4m_v2,francecentral,France Central,General purpose,Amv2,4,32.0,0,x64,40,0.276,0.46,0.162785,0.104871,0.20976,0.1518
+Standard_A4m_v2,germanywestcentral,Germany West Central,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,0.133333,0.085883,0.16898,0.121023
+Standard_A4m_v2,italynorth,Italy North,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,0.133333,0.085883,0.16898,0.121023
+Standard_A4m_v2,japaneast,Japan East,General purpose,Amv2,4,32.0,0,x64,40,0.298,0.482,0.175799,0.113242,0.22648,0.1639
+Standard_A4m_v2,koreacentral,Korea Central,General purpose,Amv2,4,32.0,0,x64,40,0.27,0.454,0.159247,0.102588,0.2052,0.1485
+Standard_A4m_v2,northeurope,North Europe,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.41,0.133333,0.085883,0.165794,0.121181
+Standard_A4m_v2,polandcentral,Poland Central,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,0.133333,0.085883,,
+Standard_A4m_v2,southcentralus,South Central US,General purpose,Amv2,4,32.0,0,x64,40,0.237,0.375,0.13984,0.090068,0.16353,0.11139
+Standard_A4m_v2,southeastasia,Southeast Asia,General purpose,Amv2,4,32.0,0,x64,40,0.248,0.425,0.146347,0.094254,0.17985,0.118668
 Standard_A4m_v2,swedencentral,Sweden Central,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,,,0.17176,0.1243
-Standard_A4m_v2,switzerlandnorth,Switzerland North,General purpose,Amv2,4,32.0,0,x64,40,0.249,0.433,,,0.18924,0.13695
-Standard_A4m_v2,uaenorth,UAE North,General purpose,Amv2,4,32.0,0,x64,40,0.238,0.422,,,0.18088,0.1309
-Standard_A4m_v2,uksouth,UK South,General purpose,Amv2,4,32.0,0,x64,40,0.26,0.394,,,0.1976,0.143
-Standard_A4m_v2,westeurope,West Europe,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,,,0.16898,0.121023
-Standard_A4m_v2,westus2,West US 2,General purpose,Amv2,4,32.0,0,x64,40,0.199,0.315,,,0.134544,0.089689
-Standard_A4m_v2,westus3,West US 3,General purpose,Amv2,4,32.0,0,x64,40,0.208,0.315,,,0.140629,0.093746
-Standard_A8_v2,australiaeast,Australia East,General purpose,Av2,8,16.0,0,x64,80,0.464,0.7,,,0.320902,0.221189
-Standard_A8_v2,brazilsouth,Brazil South,General purpose,Av2,8,16.0,0,x64,80,0.566,0.85,,,0.43016,0.3113
-Standard_A8_v2,canadacentral,Canada Central,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,,,0.30324,0.21945
-Standard_A8_v2,centralindia,Central India,General purpose,Av2,8,16.0,0,x64,80,0.433,0.65,,,0.314488,0.208013
-Standard_A8_v2,centralus,Central US,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,,,0.269724,0.17955
-Standard_A8_v2,eastasia,East Asia,General purpose,Av2,8,16.0,0,x64,80,0.464,0.7,,,0.35264,0.2552
-Standard_A8_v2,eastus,East US,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,,,0.269764,0.179829
-Standard_A8_v2,eastus2,East US 2,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,,,0.269764,0.179829
-Standard_A8_v2,francecentral,France Central,General purpose,Av2,8,16.0,0,x64,80,0.464,0.7,,,0.35264,0.2552
-Standard_A8_v2,germanywestcentral,Germany West Central,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,,,0.284126,0.20349
-Standard_A8_v2,italynorth,Italy North,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,,,0.284126,0.20349
-Standard_A8_v2,japaneast,Japan East,General purpose,Av2,8,16.0,0,x64,80,0.5,0.75,,,0.38,0.275
-Standard_A8_v2,koreacentral,Korea Central,General purpose,Av2,8,16.0,0,x64,80,0.45,0.748,,,0.342,0.2475
-Standard_A8_v2,northeurope,North Europe,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,,,0.278768,0.203756
-Standard_A8_v2,polandcentral,Poland Central,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,,,,
-Standard_A8_v2,southcentralus,South Central US,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,,,0.27531,0.18753
-Standard_A8_v2,southeastasia,Southeast Asia,General purpose,Av2,8,16.0,0,x64,80,0.417,0.625,,,0.302408,0.199535
+Standard_A4m_v2,switzerlandnorth,Switzerland North,General purpose,Amv2,4,32.0,0,x64,40,0.249,0.433,0.146918,0.094635,0.18924,0.13695
+Standard_A4m_v2,uaenorth,UAE North,General purpose,Amv2,4,32.0,0,x64,40,0.238,0.422,0.140411,0.090449,0.18088,0.1309
+Standard_A4m_v2,uksouth,UK South,General purpose,Amv2,4,32.0,0,x64,40,0.26,0.394,0.153425,0.098782,0.1976,0.143
+Standard_A4m_v2,westeurope,West Europe,General purpose,Amv2,4,32.0,0,x64,40,0.226,0.394,0.133333,0.085883,0.16898,0.121023
+Standard_A4m_v2,westus2,West US 2,General purpose,Amv2,4,32.0,0,x64,40,0.199,0.315,0.117466,0.075609,0.134544,0.089689
+Standard_A4m_v2,westus3,West US 3,General purpose,Amv2,4,32.0,0,x64,40,0.208,0.315,0.122717,0.079033,0.140629,0.093746
+Standard_A8_v2,australiaeast,Australia East,General purpose,Av2,8,16.0,0,x64,80,0.464,0.7,0.273744,0.176332,0.320902,0.221189
+Standard_A8_v2,brazilsouth,Brazil South,General purpose,Av2,8,16.0,0,x64,80,0.566,0.85,0.333904,0.215068,0.43016,0.3113
+Standard_A8_v2,canadacentral,Canada Central,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,0.235388,0.151636,0.30324,0.21945
+Standard_A8_v2,centralindia,Central India,General purpose,Av2,8,16.0,0,x64,80,0.433,0.65,0.255479,0.164536,0.314488,0.208013
+Standard_A8_v2,centralus,Central US,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,0.235388,0.151636,0.269724,0.17955
+Standard_A8_v2,eastasia,East Asia,General purpose,Av2,8,16.0,0,x64,80,0.464,0.7,0.273744,0.176332,0.35264,0.2552
+Standard_A8_v2,eastus,East US,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,0.235388,0.151636,0.269764,0.179829
+Standard_A8_v2,eastus2,East US 2,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,0.235388,0.151636,0.269764,0.179829
+Standard_A8_v2,francecentral,France Central,General purpose,Av2,8,16.0,0,x64,80,0.464,0.7,0.273744,0.176332,0.35264,0.2552
+Standard_A8_v2,germanywestcentral,Germany West Central,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,0.224201,0.144406,0.284126,0.20349
+Standard_A8_v2,italynorth,Italy North,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,0.224201,0.144406,0.284126,0.20349
+Standard_A8_v2,japaneast,Japan East,General purpose,Av2,8,16.0,0,x64,80,0.5,0.75,0.294977,0.189992,0.38,0.275
+Standard_A8_v2,koreacentral,Korea Central,General purpose,Av2,8,16.0,0,x64,80,0.45,0.748,0.265525,0.171005,0.342,0.2475
+Standard_A8_v2,northeurope,North Europe,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,0.224201,0.144406,0.278768,0.203756
+Standard_A8_v2,polandcentral,Poland Central,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,0.224201,0.144406,,
+Standard_A8_v2,southcentralus,South Central US,General purpose,Av2,8,16.0,0,x64,80,0.399,0.6,0.235388,0.151636,0.27531,0.18753
+Standard_A8_v2,southeastasia,Southeast Asia,General purpose,Av2,8,16.0,0,x64,80,0.417,0.625,0.246005,0.158447,0.302408,0.199535
 Standard_A8_v2,swedencentral,Sweden Central,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,,,0.2888,0.209
-Standard_A8_v2,switzerlandnorth,Switzerland North,General purpose,Av2,8,16.0,0,x64,80,0.394,0.762,,,0.29944,0.2167
-Standard_A8_v2,uaenorth,UAE North,General purpose,Av2,8,16.0,0,x64,80,0.4,0.768,,,0.304,0.22
-Standard_A8_v2,uksouth,UK South,General purpose,Av2,8,16.0,0,x64,80,0.383,0.575,,,0.29108,0.21065
-Standard_A8_v2,westeurope,West Europe,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,,,0.284126,0.20349
-Standard_A8_v2,westus2,West US 2,General purpose,Av2,8,16.0,0,x64,80,0.333,0.5,,,0.225141,0.150083
-Standard_A8_v2,westus3,West US 3,General purpose,Av2,8,16.0,0,x64,80,0.333,0.5,,,0.225141,0.150083
-Standard_A8m_v2,australiaeast,Australia East,General purpose,Amv2,8,64.0,0,x64,80,0.552,0.92,,,0.381763,0.263138
-Standard_A8m_v2,brazilsouth,Brazil South,General purpose,Amv2,8,64.0,0,x64,80,0.673,1.041,,,0.51148,0.37015
-Standard_A8m_v2,canadacentral,Canada Central,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.843,,,0.361,0.26125
-Standard_A8m_v2,centralindia,Central India,General purpose,Amv2,8,64.0,0,x64,80,0.519,0.887,,,0.37695,0.249328
-Standard_A8m_v2,centralus,Central US,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.843,,,0.3211,0.21375
-Standard_A8m_v2,eastasia,East Asia,General purpose,Amv2,8,64.0,0,x64,80,0.552,0.92,,,0.41952,0.3036
-Standard_A8m_v2,eastus,East US,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.72,,,0.321147,0.214083
-Standard_A8m_v2,eastus2,East US 2,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.794,,,0.321147,0.214083
-Standard_A8m_v2,francecentral,France Central,General purpose,Amv2,8,64.0,0,x64,80,0.552,0.92,,,0.41952,0.3036
-Standard_A8m_v2,germanywestcentral,Germany West Central,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,,,0.338708,0.242582
-Standard_A8m_v2,italynorth,Italy North,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,,,0.338708,0.242582
-Standard_A8m_v2,japaneast,Japan East,General purpose,Amv2,8,64.0,0,x64,80,0.596,0.964,,,0.45296,0.3278
-Standard_A8m_v2,koreacentral,Korea Central,General purpose,Amv2,8,64.0,0,x64,80,0.541,0.909,,,0.41116,0.29755
-Standard_A8m_v2,northeurope,North Europe,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,,,0.332321,0.242899
-Standard_A8m_v2,polandcentral,Poland Central,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,,,,
-Standard_A8m_v2,southcentralus,South Central US,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.75,,,0.32775,0.22325
-Standard_A8m_v2,southeastasia,Southeast Asia,General purpose,Amv2,8,64.0,0,x64,80,0.497,0.865,,,0.360424,0.237815
+Standard_A8_v2,switzerlandnorth,Switzerland North,General purpose,Av2,8,16.0,0,x64,80,0.394,0.762,0.23242,0.149734,0.29944,0.2167
+Standard_A8_v2,uaenorth,UAE North,General purpose,Av2,8,16.0,0,x64,80,0.4,0.768,0.235959,0.152017,0.304,0.22
+Standard_A8_v2,uksouth,UK South,General purpose,Av2,8,16.0,0,x64,80,0.383,0.575,0.225913,0.145548,0.29108,0.21065
+Standard_A8_v2,westeurope,West Europe,General purpose,Av2,8,16.0,0,x64,80,0.38,0.575,0.224201,0.144406,0.284126,0.20349
+Standard_A8_v2,westus2,West US 2,General purpose,Av2,8,16.0,0,x64,80,0.333,0.5,0.196461,0.126522,0.225141,0.150083
+Standard_A8_v2,westus3,West US 3,General purpose,Av2,8,16.0,0,x64,80,0.333,0.5,0.196461,0.126522,0.225141,0.150083
+Standard_A8m_v2,australiaeast,Australia East,General purpose,Amv2,8,64.0,0,x64,80,0.552,0.92,0.325685,0.209741,0.381763,0.263138
+Standard_A8m_v2,brazilsouth,Brazil South,General purpose,Amv2,8,64.0,0,x64,80,0.673,1.041,0.397032,0.255746,0.51148,0.37015
+Standard_A8m_v2,canadacentral,Canada Central,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.843,0.280251,0.180518,0.361,0.26125
+Standard_A8m_v2,centralindia,Central India,General purpose,Amv2,8,64.0,0,x64,80,0.519,0.887,0.306164,0.197222,0.37695,0.249328
+Standard_A8m_v2,centralus,Central US,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.843,0.280251,0.180518,0.3211,0.21375
+Standard_A8m_v2,eastasia,East Asia,General purpose,Amv2,8,64.0,0,x64,80,0.552,0.92,0.325685,0.209741,0.41952,0.3036
+Standard_A8m_v2,eastus,East US,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.72,0.280251,0.180518,0.321147,0.214083
+Standard_A8m_v2,eastus2,East US 2,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.794,0.280251,0.180518,0.321147,0.214083
+Standard_A8m_v2,francecentral,France Central,General purpose,Amv2,8,64.0,0,x64,80,0.552,0.92,0.325685,0.209741,0.41952,0.3036
+Standard_A8m_v2,germanywestcentral,Germany West Central,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,0.267237,0.172146,0.338708,0.242582
+Standard_A8m_v2,italynorth,Italy North,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,0.267237,0.172146,0.338708,0.242582
+Standard_A8m_v2,japaneast,Japan East,General purpose,Amv2,8,64.0,0,x64,80,0.596,0.964,0.351598,0.226484,0.45296,0.3278
+Standard_A8m_v2,koreacentral,Korea Central,General purpose,Amv2,8,64.0,0,x64,80,0.541,0.909,0.319178,0.205594,0.41116,0.29755
+Standard_A8m_v2,northeurope,North Europe,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,0.267237,0.172146,0.332321,0.242899
+Standard_A8m_v2,polandcentral,Poland Central,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,0.267237,0.172146,,
+Standard_A8m_v2,southcentralus,South Central US,General purpose,Amv2,8,64.0,0,x64,80,0.475,0.75,0.280251,0.180518,0.32775,0.22325
+Standard_A8m_v2,southeastasia,Southeast Asia,General purpose,Amv2,8,64.0,0,x64,80,0.497,0.865,0.293265,0.188851,0.360424,0.237815
 Standard_A8m_v2,swedencentral,Sweden Central,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,,,0.34428,0.24915
-Standard_A8m_v2,switzerlandnorth,Switzerland North,General purpose,Amv2,8,64.0,0,x64,80,0.498,0.866,,,0.37848,0.2739
-Standard_A8m_v2,uaenorth,UAE North,General purpose,Amv2,8,64.0,0,x64,80,0.477,0.845,,,0.36252,0.26235
-Standard_A8m_v2,uksouth,UK South,General purpose,Amv2,8,64.0,0,x64,80,0.546,0.827,,,0.41496,0.3003
-Standard_A8m_v2,westeurope,West Europe,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,,,0.338708,0.242582
-Standard_A8m_v2,westus2,West US 2,General purpose,Amv2,8,64.0,0,x64,80,0.397,0.662,,,0.268412,0.178928
-Standard_A8m_v2,westus3,West US 3,General purpose,Amv2,8,64.0,0,x64,80,0.437,0.662,,,0.295456,0.196956
+Standard_A8m_v2,switzerlandnorth,Switzerland North,General purpose,Amv2,8,64.0,0,x64,80,0.498,0.866,0.293836,0.189231,0.37848,0.2739
+Standard_A8m_v2,uaenorth,UAE North,General purpose,Amv2,8,64.0,0,x64,80,0.477,0.845,0.281393,0.181279,0.36252,0.26235
+Standard_A8m_v2,uksouth,UK South,General purpose,Amv2,8,64.0,0,x64,80,0.546,0.827,0.322146,0.207496,0.41496,0.3003
+Standard_A8m_v2,westeurope,West Europe,General purpose,Amv2,8,64.0,0,x64,80,0.453,0.821,0.267237,0.172146,0.338708,0.242582
+Standard_A8m_v2,westus2,West US 2,General purpose,Amv2,8,64.0,0,x64,80,0.397,0.662,0.234247,0.150875,0.268412,0.178928
+Standard_A8m_v2,westus3,West US 3,General purpose,Amv2,8,64.0,0,x64,80,0.437,0.662,0.257877,0.166058,0.295456,0.196956
 Standard_B12ms,australiaeast,Australia East,General purpose (burstable),Bms,12,48.0,0,x64,96,0.634,0.682,,,0.461996,0.320297
 Standard_B12ms,brazilsouth,Brazil South,General purpose (burstable),Bms,12,48.0,0,x64,96,0.806,0.854,,,0.496577,0.36536
 Standard_B12ms,canadacentral,Canada Central,General purpose (burstable),Bms,12,48.0,0,x64,96,0.556,0.604,,,0.375634,0.251423
@@ -1150,7 +1150,7 @@ Standard_D11_v2,centralus,Central US,General purpose,Dv2,2,14.0,0,x64,100,0.185,
 Standard_D11_v2,eastasia,East Asia,General purpose,Dv2,2,14.0,0,x64,100,0.229,0.352,,,0.17404,0.12595
 Standard_D11_v2,eastus,East US,General purpose,Dv2,2,14.0,0,x64,100,0.185,0.238,,,0.12765,0.08695
 Standard_D11_v2,eastus2,East US 2,General purpose,Dv2,2,14.0,0,x64,100,0.149,0.243,,,0.10281,0.07003
-Standard_D11_v2,francecentral,France Central,General purpose,Dv2,2,14.0,0,x64,100,0.234,0.308,,,0.17784,0.1287
+Standard_D11_v2,francecentral,France Central,General purpose,Dv2,2,14.0,0,x64,100,0.234,0.308,,,,
 Standard_D11_v2,germanywestcentral,Germany West Central,General purpose,Dv2,2,14.0,0,x64,100,0.166,0.279,,,0.12616,0.0913
 Standard_D11_v2,italynorth,Italy North,General purpose,Dv2,2,14.0,0,x64,100,0.171,0.263,,,0.148103,0.116878
 Standard_D11_v2,japaneast,Japan East,General purpose,Dv2,2,14.0,0,x64,100,0.229,0.327,,,0.17404,0.12595
@@ -1554,7 +1554,7 @@ Standard_D128pls_v7,centralus,Central US,General purpose,Dplsv7,128,256.0,0,Arm6
 Standard_D128pls_v7,eastasia,East Asia,General purpose,Dplsv7,128,256.0,0,Arm64,0,8.595,14.483,5.07089,3.265982,5.8446,4.03965
 Standard_D128pls_v7,eastus,East US,General purpose,Dplsv7,128,256.0,0,Arm64,0,5.545,11.433,3.271575,2.107078,3.7706,2.60615
 Standard_D128pls_v7,eastus2,East US 2,General purpose,Dplsv7,128,256.0,0,Arm64,0,5.545,11.433,3.271575,2.107078,3.7706,2.60615
-Standard_D128pls_v7,francecentral,France Central,General purpose,Dplsv7,128,256.0,0,Arm64,0,6.931,12.819,4.089384,2.633866,4.71308,3.25757
+Standard_D128pls_v7,francecentral,France Central,General purpose,Dplsv7,128,256.0,0,Arm64,0,8.099,13.987,4.778539,3.077702,5.50732,3.80653
 Standard_D128pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,128,256.0,0,Arm64,0,7.208,13.096,4.252968,2.739193,4.90144,3.38776
 Standard_D128pls_v7,italynorth,Italy North,General purpose,Dplsv7,128,256.0,0,Arm64,0,7.208,13.096,4.252968,2.739193,4.90144,3.38776
 Standard_D128pls_v7,japaneast,Japan East,General purpose,Dplsv7,128,256.0,0,Arm64,0,8.04,13.928,4.743721,3.055289,5.4672,3.7788
@@ -1577,7 +1577,7 @@ Standard_D128ps_v7,centralus,Central US,General purpose,Dpsv7,128,512.0,0,Arm64,
 Standard_D128ps_v7,eastasia,East Asia,General purpose,Dpsv7,128,512.0,0,Arm64,0,9.706,15.594,5.72637,3.688166,6.60008,4.56182
 Standard_D128ps_v7,eastus,East US,General purpose,Dpsv7,128,512.0,0,Arm64,0,6.262,12.15,3.694406,2.379452,4.25816,2.94314
 Standard_D128ps_v7,eastus2,East US 2,General purpose,Dpsv7,128,512.0,0,Arm64,0,6.262,12.15,3.694406,2.379452,4.25816,2.94314
-Standard_D128ps_v7,francecentral,France Central,General purpose,Dpsv7,128,512.0,0,Arm64,0,7.827,13.715,4.618037,2.974353,5.32236,3.67869
+Standard_D128ps_v7,francecentral,France Central,General purpose,Dpsv7,128,512.0,0,Arm64,0,9.114,15.002,5.377055,3.463166,6.19752,4.28358
 Standard_D128ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,128,512.0,0,Arm64,0,8.14,14.028,4.80274,3.093303,5.5352,3.8258
 Standard_D128ps_v7,italynorth,Italy North,General purpose,Dpsv7,128,512.0,0,Arm64,0,8.14,14.028,4.80274,3.093303,5.5352,3.8258
 Standard_D128ps_v7,japaneast,Japan East,General purpose,Dpsv7,128,512.0,0,Arm64,0,9.08,14.968,5.356963,3.450228,6.1744,4.2676
@@ -1684,7 +1684,7 @@ Standard_D13_v2,centralus,Central US,General purpose,Dv2,8,56.0,0,x64,400,0.741,
 Standard_D13_v2,eastasia,East Asia,General purpose,Dv2,8,56.0,0,x64,400,0.918,1.407,,,0.69768,0.5049
 Standard_D13_v2,eastus,East US,General purpose,Dv2,8,56.0,0,x64,400,0.741,0.952,,,0.51129,0.34827
 Standard_D13_v2,eastus2,East US 2,General purpose,Dv2,8,56.0,0,x64,400,0.598,0.972,,,0.41262,0.28106
-Standard_D13_v2,francecentral,France Central,General purpose,Dv2,8,56.0,0,x64,400,0.937,1.23,,,0.71212,0.51535
+Standard_D13_v2,francecentral,France Central,General purpose,Dv2,8,56.0,0,x64,400,0.937,1.23,,,,
 Standard_D13_v2,germanywestcentral,Germany West Central,General purpose,Dv2,8,56.0,0,x64,400,0.664,1.114,,,0.50464,0.3652
 Standard_D13_v2,italynorth,Italy North,General purpose,Dv2,8,56.0,0,x64,400,0.69,1.058,,,0.597609,0.471615
 Standard_D13_v2,japaneast,Japan East,General purpose,Dv2,8,56.0,0,x64,400,0.918,1.309,,,0.69768,0.5049
@@ -1727,7 +1727,7 @@ Standard_D14_v2,centralus,Central US,General purpose,Dv2,16,112.0,0,x64,800,1.48
 Standard_D14_v2,eastasia,East Asia,General purpose,Dv2,16,112.0,0,x64,800,1.835,2.814,,,1.3946,1.00925
 Standard_D14_v2,eastus,East US,General purpose,Dv2,16,112.0,0,x64,800,1.482,1.904,,,1.02258,0.69654
 Standard_D14_v2,eastus2,East US 2,General purpose,Dv2,16,112.0,0,x64,800,1.196,1.944,,,0.82524,0.56212
-Standard_D14_v2,francecentral,France Central,General purpose,Dv2,16,112.0,0,x64,800,1.874,2.46,,,1.42424,1.0307
+Standard_D14_v2,francecentral,France Central,General purpose,Dv2,16,112.0,0,x64,800,1.874,2.46,,,,
 Standard_D14_v2,germanywestcentral,Germany West Central,General purpose,Dv2,16,112.0,0,x64,800,1.328,2.228,,,1.00928,0.7304
 Standard_D14_v2,italynorth,Italy North,General purpose,Dv2,16,112.0,0,x64,800,1.38,2.116,,,1.195218,0.94323
 Standard_D14_v2,japaneast,Japan East,General purpose,Dv2,16,112.0,0,x64,800,1.835,2.617,,,1.3946,1.00925
@@ -1752,7 +1752,7 @@ Standard_D15_v2,centralus,Central US,General purpose,Dv2,20,140.0,0,x64,1000,1.8
 Standard_D15_v2,eastasia,East Asia,General purpose,Dv2,20,140.0,0,x64,1000,2.294,3.518,,,1.74344,1.2617
 Standard_D15_v2,eastus,East US,General purpose,Dv2,20,140.0,0,x64,1000,1.853,2.38,,,1.27857,0.87091
 Standard_D15_v2,eastus2,East US 2,General purpose,Dv2,20,140.0,0,x64,1000,1.495,2.43,,,1.03155,0.70265
-Standard_D15_v2,francecentral,France Central,General purpose,Dv2,20,140.0,0,x64,1000,2.343,3.075,,,1.78068,1.28865
+Standard_D15_v2,francecentral,France Central,General purpose,Dv2,20,140.0,0,x64,1000,2.343,3.075,,,,
 Standard_D15_v2,germanywestcentral,Germany West Central,General purpose,Dv2,20,140.0,0,x64,1000,1.66,2.785,,,1.2616,0.913
 Standard_D15_v2,italynorth,Italy North,General purpose,Dv2,20,140.0,0,x64,1000,1.725,2.645,,,1.494023,1.179037
 Standard_D15_v2,japaneast,Japan East,General purpose,Dv2,20,140.0,0,x64,1000,2.294,3.271,,,1.74344,1.2617
@@ -2770,7 +2770,7 @@ Standard_D16pls_v7,centralus,Central US,General purpose,Dplsv7,16,32.0,0,Arm64,0
 Standard_D16pls_v7,eastasia,East Asia,General purpose,Dplsv7,16,32.0,0,Arm64,0,1.074,1.81,0.633904,0.408257,0.73032,0.50478
 Standard_D16pls_v7,eastus,East US,General purpose,Dplsv7,16,32.0,0,Arm64,0,0.693,1.429,0.408904,0.263394,0.47124,0.32571
 Standard_D16pls_v7,eastus2,East US 2,General purpose,Dplsv7,16,32.0,0,Arm64,0,0.693,1.429,0.408904,0.263394,0.47124,0.32571
-Standard_D16pls_v7,francecentral,France Central,General purpose,Dplsv7,16,32.0,0,Arm64,0,0.866,1.602,0.511187,0.329224,0.58888,0.40702
+Standard_D16pls_v7,francecentral,France Central,General purpose,Dplsv7,16,32.0,0,Arm64,0,1.012,1.748,0.59726,0.384703,0.68816,0.47564
 Standard_D16pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,16,32.0,0,Arm64,0,0.901,1.637,0.531621,0.34239,0.61268,0.42347
 Standard_D16pls_v7,italynorth,Italy North,General purpose,Dplsv7,16,32.0,0,Arm64,0,0.901,1.637,0.531621,0.34239,0.61268,0.42347
 Standard_D16pls_v7,japaneast,Japan East,General purpose,Dplsv7,16,32.0,0,Arm64,0,1.005,1.741,0.592922,0.381925,0.6834,0.47235
@@ -2836,7 +2836,7 @@ Standard_D16ps_v7,centralus,Central US,General purpose,Dpsv7,16,64.0,0,Arm64,0,0
 Standard_D16ps_v7,eastasia,East Asia,General purpose,Dpsv7,16,64.0,0,Arm64,0,1.213,1.949,0.715753,0.461035,0.82484,0.57011
 Standard_D16ps_v7,eastus,East US,General purpose,Dpsv7,16,64.0,0,Arm64,0,0.783,1.519,0.461758,0.297451,0.53244,0.36801
 Standard_D16ps_v7,eastus2,East US 2,General purpose,Dpsv7,16,64.0,0,Arm64,0,0.783,1.519,0.461758,0.297451,0.53244,0.36801
-Standard_D16ps_v7,francecentral,France Central,General purpose,Dpsv7,16,64.0,0,Arm64,0,0.978,1.714,0.577283,0.371804,0.66504,0.45966
+Standard_D16ps_v7,francecentral,France Central,General purpose,Dpsv7,16,64.0,0,Arm64,0,1.139,1.875,0.672146,0.432915,0.77452,0.53533
 Standard_D16ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,16,64.0,0,Arm64,0,1.018,1.754,0.600342,0.386682,0.69224,0.47846
 Standard_D16ps_v7,italynorth,Italy North,General purpose,Dpsv7,16,64.0,0,Arm64,0,1.018,1.754,0.600342,0.386682,0.69224,0.47846
 Standard_D16ps_v7,japaneast,Japan East,General purpose,Dpsv7,16,64.0,0,Arm64,0,1.135,1.871,0.669635,0.431279,0.7718,0.53345
@@ -3158,7 +3158,7 @@ Standard_D1pls_v7,centralus,Central US,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.
 Standard_D1pls_v7,eastasia,East Asia,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0671,0.113,0.039612,0.025533,0.045628,0.031537
 Standard_D1pls_v7,eastus,East US,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0433,0.0893,0.025571,0.016476,0.029444,0.020351
 Standard_D1pls_v7,eastus2,East US 2,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0433,0.0893,0.025571,0.016476,0.029444,0.020351
-Standard_D1pls_v7,francecentral,France Central,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0542,0.1,0.031963,0.020586,0.036856,0.025474
+Standard_D1pls_v7,francecentral,France Central,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0633,0.109,0.037329,0.024049,0.043044,0.029751
 Standard_D1pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0563,0.102,0.033219,0.021385,0.038284,0.026461
 Standard_D1pls_v7,italynorth,Italy North,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0563,0.102,0.033219,0.021385,0.038284,0.026461
 Standard_D1pls_v7,japaneast,Japan East,General purpose,Dplsv7,1,2.0,0,Arm64,0,0.0628,0.109,0.0371,0.023858,0.042704,0.029516
@@ -3181,7 +3181,7 @@ Standard_D1ps_v7,centralus,Central US,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.04
 Standard_D1ps_v7,eastasia,East Asia,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0758,0.122,0.044749,0.028805,0.051544,0.035626
 Standard_D1ps_v7,eastus,East US,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0489,0.0949,0.028881,0.018607,0.033252,0.022983
 Standard_D1ps_v7,eastus2,East US 2,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0489,0.0949,0.028881,0.018607,0.033252,0.022983
-Standard_D1ps_v7,francecentral,France Central,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0612,0.107,0.036073,0.02325,0.041616,0.028764
+Standard_D1ps_v7,francecentral,France Central,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0712,0.117,0.042009,0.027055,0.048416,0.033464
 Standard_D1ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0636,0.11,0.037557,0.024163,0.043248,0.029892
 Standard_D1ps_v7,italynorth,Italy North,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0636,0.11,0.037557,0.024163,0.043248,0.029892
 Standard_D1ps_v7,japaneast,Japan East,General purpose,Dpsv7,1,4.0,0,Arm64,0,0.0709,0.117,0.041895,0.026941,0.048212,0.033323
@@ -4213,7 +4213,7 @@ Standard_D2pls_v7,centralus,Central US,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.
 Standard_D2pls_v7,eastasia,East Asia,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.134,0.226,0.079224,0.051027,0.09112,0.06298
 Standard_D2pls_v7,eastus,East US,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.0866,0.179,0.051142,0.032915,0.058888,0.040702
 Standard_D2pls_v7,eastus2,East US 2,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.0866,0.179,0.051142,0.032915,0.058888,0.040702
-Standard_D2pls_v7,francecentral,France Central,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.108,0.2,0.063927,0.041172,0.07344,0.05076
+Standard_D2pls_v7,francecentral,France Central,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.127,0.219,0.074658,0.048097,0.08636,0.05969
 Standard_D2pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.113,0.205,0.066438,0.042808,0.07684,0.05311
 Standard_D2pls_v7,italynorth,Italy North,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.113,0.205,0.066438,0.042808,0.07684,0.05311
 Standard_D2pls_v7,japaneast,Japan East,General purpose,Dplsv7,2,4.0,0,Arm64,0,0.126,0.218,0.074087,0.047755,0.08568,0.05922
@@ -4279,7 +4279,7 @@ Standard_D2ps_v7,centralus,Central US,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.09
 Standard_D2ps_v7,eastasia,East Asia,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.152,0.244,0.089498,0.05761,0.10336,0.07144
 Standard_D2ps_v7,eastus,East US,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.0978,0.19,0.057763,0.037177,0.066504,0.045966
 Standard_D2ps_v7,eastus2,East US 2,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.0978,0.19,0.057763,0.037177,0.066504,0.045966
-Standard_D2ps_v7,francecentral,France Central,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.122,0.214,0.072146,0.046461,0.08296,0.05734
+Standard_D2ps_v7,francecentral,France Central,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.142,0.234,0.084018,0.05411,0.09656,0.06674
 Standard_D2ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.127,0.219,0.075,0.048326,0.08636,0.05969
 Standard_D2ps_v7,italynorth,Italy North,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.127,0.219,0.075,0.048326,0.08636,0.05969
 Standard_D2ps_v7,japaneast,Japan East,General purpose,Dpsv7,2,8.0,0,Arm64,0,0.142,0.234,0.083676,0.053919,0.09656,0.06674
@@ -5331,7 +5331,7 @@ Standard_D32pls_v7,centralus,Central US,General purpose,Dplsv7,32,64.0,0,Arm64,0
 Standard_D32pls_v7,eastasia,East Asia,General purpose,Dplsv7,32,64.0,0,Arm64,0,2.149,3.621,1.267694,0.816476,1.46132,1.01003
 Standard_D32pls_v7,eastus,East US,General purpose,Dplsv7,32,64.0,0,Arm64,0,1.386,2.858,0.817922,0.526788,0.94248,0.65142
 Standard_D32pls_v7,eastus2,East US 2,General purpose,Dplsv7,32,64.0,0,Arm64,0,1.386,2.858,0.817922,0.526788,0.94248,0.65142
-Standard_D32pls_v7,francecentral,France Central,General purpose,Dplsv7,32,64.0,0,Arm64,0,1.733,3.205,1.022374,0.658447,1.17844,0.81451
+Standard_D32pls_v7,francecentral,France Central,General purpose,Dplsv7,32,64.0,0,Arm64,0,2.025,3.497,1.194635,0.769406,1.377,0.95175
 Standard_D32pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,32,64.0,0,Arm64,0,1.802,3.274,1.063242,0.684817,1.22536,0.84694
 Standard_D32pls_v7,italynorth,Italy North,General purpose,Dplsv7,32,64.0,0,Arm64,0,1.802,3.274,1.063242,0.684817,1.22536,0.84694
 Standard_D32pls_v7,japaneast,Japan East,General purpose,Dplsv7,32,64.0,0,Arm64,0,2.01,3.482,1.185959,0.763813,1.3668,0.9447
@@ -5397,7 +5397,7 @@ Standard_D32ps_v7,centralus,Central US,General purpose,Dpsv7,32,128.0,0,Arm64,0,
 Standard_D32ps_v7,eastasia,East Asia,General purpose,Dpsv7,32,128.0,0,Arm64,0,2.426,3.898,1.431621,0.922032,1.64968,1.14022
 Standard_D32ps_v7,eastus,East US,General purpose,Dpsv7,32,128.0,0,Arm64,0,1.565,3.037,0.92363,0.594863,1.0642,0.73555
 Standard_D32ps_v7,eastus2,East US 2,General purpose,Dpsv7,32,128.0,0,Arm64,0,1.565,3.037,0.92363,0.594863,1.0642,0.73555
-Standard_D32ps_v7,francecentral,France Central,General purpose,Dpsv7,32,128.0,0,Arm64,0,1.957,3.429,1.154566,0.743569,1.33076,0.91979
+Standard_D32ps_v7,francecentral,France Central,General purpose,Dpsv7,32,128.0,0,Arm64,0,2.278,3.75,1.344292,0.865791,1.54904,1.07066
 Standard_D32ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,32,128.0,0,Arm64,0,2.035,3.507,1.200685,0.773326,1.3838,0.95645
 Standard_D32ps_v7,italynorth,Italy North,General purpose,Dpsv7,32,128.0,0,Arm64,0,2.035,3.507,1.200685,0.773326,1.3838,0.95645
 Standard_D32ps_v7,japaneast,Japan East,General purpose,Dpsv7,32,128.0,0,Arm64,0,2.27,3.742,1.339269,0.862557,1.5436,1.0669
@@ -5567,7 +5567,7 @@ Standard_D3_v2,centralus,Central US,General purpose,Dv2,4,14.0,0,x64,200,0.293,0
 Standard_D3_v2,eastasia,East Asia,General purpose,Dv2,4,14.0,0,x64,200,0.428,0.667,,,0.32528,0.2354
 Standard_D3_v2,eastus,East US,General purpose,Dv2,4,14.0,0,x64,200,0.293,0.476,,,0.20217,0.13771
 Standard_D3_v2,eastus2,East US 2,General purpose,Dv2,4,14.0,0,x64,200,0.229,0.468,,,0.15801,0.10763
-Standard_D3_v2,francecentral,France Central,General purpose,Dv2,4,14.0,0,x64,200,0.351,0.588,,,0.26676,0.19305
+Standard_D3_v2,francecentral,France Central,General purpose,Dv2,4,14.0,0,x64,200,0.351,0.588,,,,
 Standard_D3_v2,germanywestcentral,Germany West Central,General purpose,Dv2,4,14.0,0,x64,200,0.266,0.533,,,0.20216,0.1463
 Standard_D3_v2,italynorth,Italy North,General purpose,Dv2,4,14.0,0,x64,200,0.272,0.456,,,0.235579,0.185912
 Standard_D3_v2,japaneast,Japan East,General purpose,Dv2,4,14.0,0,x64,200,0.409,0.546,,,0.31084,0.22495
@@ -6508,7 +6508,7 @@ Standard_D48pls_v7,centralus,Central US,General purpose,Dplsv7,48,96.0,0,Arm64,0
 Standard_D48pls_v7,eastasia,East Asia,General purpose,Dplsv7,48,96.0,0,Arm64,0,3.223,5.431,1.901598,1.224734,2.19164,1.51481
 Standard_D48pls_v7,eastus,East US,General purpose,Dplsv7,48,96.0,0,Arm64,0,2.079,4.287,1.226826,0.790145,1.41372,0.97713
 Standard_D48pls_v7,eastus2,East US 2,General purpose,Dplsv7,48,96.0,0,Arm64,0,2.079,4.287,1.226826,0.790145,1.41372,0.97713
-Standard_D48pls_v7,francecentral,France Central,General purpose,Dplsv7,48,96.0,0,Arm64,0,2.599,4.807,1.533562,0.987709,1.76732,1.22153
+Standard_D48pls_v7,francecentral,France Central,General purpose,Dplsv7,48,96.0,0,Arm64,0,3.037,5.245,1.791895,1.154148,2.06516,1.42739
 Standard_D48pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,48,96.0,0,Arm64,0,2.703,4.911,1.594863,1.027207,1.83804,1.27041
 Standard_D48pls_v7,italynorth,Italy North,General purpose,Dplsv7,48,96.0,0,Arm64,0,2.703,4.911,1.594863,1.027207,1.83804,1.27041
 Standard_D48pls_v7,japaneast,Japan East,General purpose,Dplsv7,48,96.0,0,Arm64,0,3.015,5.223,1.778881,1.145738,2.0502,1.41705
@@ -6574,7 +6574,7 @@ Standard_D48ps_v7,centralus,Central US,General purpose,Dpsv7,48,192.0,0,Arm64,0,
 Standard_D48ps_v7,eastasia,East Asia,General purpose,Dpsv7,48,192.0,0,Arm64,0,3.64,5.848,2.147374,1.383067,2.4752,1.7108
 Standard_D48ps_v7,eastus,East US,General purpose,Dpsv7,48,192.0,0,Arm64,0,2.348,4.556,1.385388,0.892314,1.59664,1.10356
 Standard_D48ps_v7,eastus2,East US 2,General purpose,Dpsv7,48,192.0,0,Arm64,0,2.348,4.556,1.385388,0.892314,1.59664,1.10356
-Standard_D48ps_v7,francecentral,France Central,General purpose,Dpsv7,48,192.0,0,Arm64,0,2.935,5.143,1.731735,1.115373,1.9958,1.37945
+Standard_D48ps_v7,francecentral,France Central,General purpose,Dpsv7,48,192.0,0,Arm64,0,3.418,5.626,2.016438,1.298706,2.32424,1.60646
 Standard_D48ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,48,192.0,0,Arm64,0,3.053,5.261,1.801027,1.160008,2.07604,1.43491
 Standard_D48ps_v7,italynorth,Italy North,General purpose,Dpsv7,48,192.0,0,Arm64,0,3.053,5.261,1.801027,1.160008,2.07604,1.43491
 Standard_D48ps_v7,japaneast,Japan East,General purpose,Dpsv7,48,192.0,0,Arm64,0,3.405,5.613,2.008904,1.293836,2.3154,1.60035
@@ -6710,7 +6710,7 @@ Standard_D4_v2,centralus,Central US,General purpose,Dv2,8,28.0,0,x64,400,0.585,1
 Standard_D4_v2,eastasia,East Asia,General purpose,Dv2,8,28.0,0,x64,400,0.857,1.333,,,0.65132,0.47135
 Standard_D4_v2,eastus,East US,General purpose,Dv2,8,28.0,0,x64,400,0.585,0.952,,,0.40365,0.27495
 Standard_D4_v2,eastus2,East US 2,General purpose,Dv2,8,28.0,0,x64,400,0.458,0.936,,,0.31602,0.21526
-Standard_D4_v2,francecentral,France Central,General purpose,Dv2,8,28.0,0,x64,400,0.702,1.176,,,0.53352,0.3861
+Standard_D4_v2,francecentral,France Central,General purpose,Dv2,8,28.0,0,x64,400,0.702,1.176,,,,
 Standard_D4_v2,germanywestcentral,Germany West Central,General purpose,Dv2,8,28.0,0,x64,400,0.532,1.066,,,0.40432,0.2926
 Standard_D4_v2,italynorth,Italy North,General purpose,Dv2,8,28.0,0,x64,400,0.543,0.911,,,0.470292,0.37114
 Standard_D4_v2,japaneast,Japan East,General purpose,Dv2,8,28.0,0,x64,400,0.818,1.091,,,0.62168,0.4499
@@ -7633,7 +7633,7 @@ Standard_D4pls_v7,centralus,Central US,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.
 Standard_D4pls_v7,eastasia,East Asia,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.269,0.453,0.158447,0.102055,0.18292,0.12643
 Standard_D4pls_v7,eastus,East US,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.173,0.357,0.102283,0.06583,0.11764,0.08131
 Standard_D4pls_v7,eastus2,East US 2,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.173,0.357,0.102283,0.06583,0.11764,0.08131
-Standard_D4pls_v7,francecentral,France Central,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.217,0.401,0.12774,0.082306,0.14756,0.10199
+Standard_D4pls_v7,francecentral,France Central,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.253,0.437,0.149315,0.096195,0.17204,0.11891
 Standard_D4pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.225,0.409,0.132877,0.085616,0.153,0.10575
 Standard_D4pls_v7,italynorth,Italy North,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.225,0.409,0.132877,0.085616,0.153,0.10575
 Standard_D4pls_v7,japaneast,Japan East,General purpose,Dplsv7,4,8.0,0,Arm64,0,0.251,0.435,0.148288,0.095472,0.17068,0.11797
@@ -7699,7 +7699,7 @@ Standard_D4ps_v7,centralus,Central US,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.1
 Standard_D4ps_v7,eastasia,East Asia,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.303,0.487,0.178995,0.115259,0.20604,0.14241
 Standard_D4ps_v7,eastus,East US,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.196,0.38,0.115411,0.074353,0.13328,0.09212
 Standard_D4ps_v7,eastus2,East US 2,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.196,0.38,0.115411,0.074353,0.13328,0.09212
-Standard_D4ps_v7,francecentral,France Central,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.245,0.429,0.144292,0.09296,0.1666,0.11515
+Standard_D4ps_v7,francecentral,France Central,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.285,0.469,0.168037,0.108219,0.1938,0.13395
 Standard_D4ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.254,0.438,0.150114,0.096651,0.17272,0.11938
 Standard_D4ps_v7,italynorth,Italy North,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.254,0.438,0.150114,0.096651,0.17272,0.11938
 Standard_D4ps_v7,japaneast,Japan East,General purpose,Dpsv7,4,16.0,0,Arm64,0,0.284,0.468,0.167352,0.107839,0.19312,0.13348
@@ -8758,7 +8758,7 @@ Standard_D64pls_v7,centralus,Central US,General purpose,Dplsv7,64,128.0,0,Arm64,
 Standard_D64pls_v7,eastasia,East Asia,General purpose,Dplsv7,64,128.0,0,Arm64,0,4.297,7.241,2.535388,1.632991,2.92196,2.01959
 Standard_D64pls_v7,eastus,East US,General purpose,Dplsv7,64,128.0,0,Arm64,0,2.772,5.716,1.635731,1.053539,1.88496,1.30284
 Standard_D64pls_v7,eastus2,East US 2,General purpose,Dplsv7,64,128.0,0,Arm64,0,2.772,5.716,1.635731,1.053539,1.88496,1.30284
-Standard_D64pls_v7,francecentral,France Central,General purpose,Dplsv7,64,128.0,0,Arm64,0,3.466,6.41,2.044749,1.316933,2.35688,1.62902
+Standard_D64pls_v7,francecentral,France Central,General purpose,Dplsv7,64,128.0,0,Arm64,0,4.05,6.994,2.389269,1.538851,2.754,1.9035
 Standard_D64pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,64,128.0,0,Arm64,0,3.604,6.548,2.126484,1.369597,2.45072,1.69388
 Standard_D64pls_v7,italynorth,Italy North,General purpose,Dplsv7,64,128.0,0,Arm64,0,3.604,6.548,2.126484,1.369597,2.45072,1.69388
 Standard_D64pls_v7,japaneast,Japan East,General purpose,Dplsv7,64,128.0,0,Arm64,0,4.02,6.964,2.371804,1.527626,2.7336,1.8894
@@ -8824,7 +8824,7 @@ Standard_D64ps_v7,centralus,Central US,General purpose,Dpsv7,64,256.0,0,Arm64,0,
 Standard_D64ps_v7,eastasia,East Asia,General purpose,Dpsv7,64,256.0,0,Arm64,0,4.853,7.797,2.863242,1.844102,3.30004,2.28091
 Standard_D64ps_v7,eastus,East US,General purpose,Dpsv7,64,256.0,0,Arm64,0,3.131,6.075,1.84726,1.189726,2.12908,1.47157
 Standard_D64ps_v7,eastus2,East US 2,General purpose,Dpsv7,64,256.0,0,Arm64,0,3.131,6.075,1.84726,1.189726,2.12908,1.47157
-Standard_D64ps_v7,francecentral,France Central,General purpose,Dpsv7,64,256.0,0,Arm64,0,3.914,6.858,2.309018,1.487177,2.66152,1.83958
+Standard_D64ps_v7,francecentral,France Central,General purpose,Dpsv7,64,256.0,0,Arm64,0,4.557,7.501,2.68847,1.731583,3.09876,2.14179
 Standard_D64ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,64,256.0,0,Arm64,0,4.07,7.014,2.40137,1.546651,2.7676,1.9129
 Standard_D64ps_v7,italynorth,Italy North,General purpose,Dpsv7,64,256.0,0,Arm64,0,4.07,7.014,2.40137,1.546651,2.7676,1.9129
 Standard_D64ps_v7,japaneast,Japan East,General purpose,Dpsv7,64,256.0,0,Arm64,0,4.54,7.484,2.678425,1.725114,3.0872,2.1338
@@ -9858,7 +9858,7 @@ Standard_D8pls_v7,centralus,Central US,General purpose,Dplsv7,8,16.0,0,Arm64,0,0
 Standard_D8pls_v7,eastasia,East Asia,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.537,0.905,0.316895,0.20411,0.36516,0.25239
 Standard_D8pls_v7,eastus,East US,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.347,0.715,0.204452,0.131697,0.23596,0.16309
 Standard_D8pls_v7,eastus2,East US 2,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.347,0.715,0.204452,0.131697,0.23596,0.16309
-Standard_D8pls_v7,francecentral,France Central,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.433,0.801,0.255594,0.164612,0.29444,0.20351
+Standard_D8pls_v7,francecentral,France Central,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.506,0.874,0.29863,0.192352,0.34408,0.23782
 Standard_D8pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.451,0.819,0.265868,0.171195,0.30668,0.21197
 Standard_D8pls_v7,italynorth,Italy North,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.451,0.819,0.265868,0.171195,0.30668,0.21197
 Standard_D8pls_v7,japaneast,Japan East,General purpose,Dplsv7,8,16.0,0,Arm64,0,0.503,0.871,0.296461,0.190944,0.34204,0.23641
@@ -9924,7 +9924,7 @@ Standard_D8ps_v7,centralus,Central US,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.3
 Standard_D8ps_v7,eastasia,East Asia,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.607,0.975,0.357877,0.230518,0.41276,0.28529
 Standard_D8ps_v7,eastus,East US,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.391,0.759,0.230936,0.148706,0.26588,0.18377
 Standard_D8ps_v7,eastus2,East US 2,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.391,0.759,0.230936,0.148706,0.26588,0.18377
-Standard_D8ps_v7,francecentral,France Central,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.489,0.857,0.288584,0.185883,0.33252,0.22983
+Standard_D8ps_v7,francecentral,France Central,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.57,0.938,0.336073,0.216438,0.3876,0.2679
 Standard_D8ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.509,0.877,0.300228,0.193341,0.34612,0.23923
 Standard_D8ps_v7,italynorth,Italy North,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.509,0.877,0.300228,0.193341,0.34612,0.23923
 Standard_D8ps_v7,japaneast,Japan East,General purpose,Dpsv7,8,32.0,0,Arm64,0,0.567,0.935,0.334817,0.215639,0.38556,0.26649
@@ -10805,7 +10805,7 @@ Standard_D96pls_v7,centralus,Central US,General purpose,Dplsv7,96,192.0,0,Arm64,
 Standard_D96pls_v7,eastasia,East Asia,General purpose,Dplsv7,96,192.0,0,Arm64,0,6.446,10.862,3.803196,2.449467,4.38328,3.02962
 Standard_D96pls_v7,eastus,East US,General purpose,Dplsv7,96,192.0,0,Arm64,0,4.159,8.575,2.453653,1.580327,2.82812,1.95473
 Standard_D96pls_v7,eastus2,East US 2,General purpose,Dplsv7,96,192.0,0,Arm64,0,4.159,8.575,2.453653,1.580327,2.82812,1.95473
-Standard_D96pls_v7,francecentral,France Central,General purpose,Dplsv7,96,192.0,0,Arm64,0,5.198,9.614,3.067009,1.975381,3.53464,2.44306
+Standard_D96pls_v7,francecentral,France Central,General purpose,Dplsv7,96,192.0,0,Arm64,0,6.074,10.49,3.583904,2.308257,4.13032,2.85478
 Standard_D96pls_v7,germanywestcentral,Germany West Central,General purpose,Dplsv7,96,192.0,0,Arm64,0,5.406,9.822,3.189726,2.054414,3.67608,2.54082
 Standard_D96pls_v7,italynorth,Italy North,General purpose,Dplsv7,96,192.0,0,Arm64,0,5.406,9.822,3.189726,2.054414,3.67608,2.54082
 Standard_D96pls_v7,japaneast,Japan East,General purpose,Dplsv7,96,192.0,0,Arm64,0,6.03,10.446,3.557763,2.291438,4.1004,2.8341
@@ -10852,7 +10852,7 @@ Standard_D96ps_v7,centralus,Central US,General purpose,Dpsv7,96,384.0,0,Arm64,0,
 Standard_D96ps_v7,eastasia,East Asia,General purpose,Dpsv7,96,384.0,0,Arm64,0,7.279,11.695,4.294749,2.766134,4.94972,3.42113
 Standard_D96ps_v7,eastus,East US,General purpose,Dpsv7,96,384.0,0,Arm64,0,4.696,9.112,2.770776,1.784589,3.19328,2.20712
 Standard_D96ps_v7,eastus2,East US 2,General purpose,Dpsv7,96,384.0,0,Arm64,0,4.696,9.112,2.770776,1.784589,3.19328,2.20712
-Standard_D96ps_v7,francecentral,France Central,General purpose,Dpsv7,96,384.0,0,Arm64,0,5.87,10.286,3.463584,2.230746,3.9916,2.7589
+Standard_D96ps_v7,francecentral,France Central,General purpose,Dpsv7,96,384.0,0,Arm64,0,6.835,11.251,4.032763,2.597374,4.6478,3.21245
 Standard_D96ps_v7,germanywestcentral,Germany West Central,General purpose,Dpsv7,96,384.0,0,Arm64,0,6.105,10.521,3.602055,2.319977,4.1514,2.86935
 Standard_D96ps_v7,italynorth,Italy North,General purpose,Dpsv7,96,384.0,0,Arm64,0,6.105,10.521,3.602055,2.319977,4.1514,2.86935
 Standard_D96ps_v7,japaneast,Japan East,General purpose,Dpsv7,96,384.0,0,Arm64,0,6.81,11.226,4.017694,2.587671,4.6308,3.2007
@@ -13506,7 +13506,7 @@ Standard_E16_v3,centralus,Central US,Memory optimized,Ev3,16,128.0,0,x64,400,1.1
 Standard_E16_v3,eastasia,East Asia,Memory optimized,Ev3,16,128.0,0,x64,400,1.336,2.072,,,1.01536,0.7348
 Standard_E16_v3,eastus,East US,Memory optimized,Ev3,16,128.0,0,x64,400,1.008,1.744,,,0.69552,0.47376
 Standard_E16_v3,eastus2,East US 2,Memory optimized,Ev3,16,128.0,0,x64,400,1.064,1.8,,,0.73416,0.50008
-Standard_E16_v3,francecentral,France Central,Memory optimized,Ev3,16,128.0,0,x64,400,1.248,1.984,,,0.94848,0.6864
+Standard_E16_v3,francecentral,France Central,Memory optimized,Ev3,16,128.0,0,x64,400,1.248,1.984,,,,
 Standard_E16_v3,germanywestcentral,Germany West Central,Memory optimized,Ev3,16,128.0,0,x64,400,1.216,1.952,,,0.92416,0.6688
 Standard_E16_v3,italynorth,Italy North,Memory optimized,Ev3,16,128.0,0,x64,400,1.184,1.92,,,0.85248,0.61568
 Standard_E16_v3,japaneast,Japan East,Memory optimized,Ev3,16,128.0,0,x64,400,1.28,2.016,,,0.9728,0.704
@@ -14962,7 +14962,7 @@ Standard_E2_v3,centralus,Central US,Memory optimized,Ev3,2,16.0,0,x64,50,0.146,0
 Standard_E2_v3,eastasia,East Asia,Memory optimized,Ev3,2,16.0,0,x64,50,0.167,0.259,,,0.12692,0.09185
 Standard_E2_v3,eastus,East US,Memory optimized,Ev3,2,16.0,0,x64,50,0.126,0.218,,,0.08694,0.05922
 Standard_E2_v3,eastus2,East US 2,Memory optimized,Ev3,2,16.0,0,x64,50,0.133,0.225,,,0.09177,0.06251
-Standard_E2_v3,francecentral,France Central,Memory optimized,Ev3,2,16.0,0,x64,50,0.156,0.248,,,0.11856,0.0858
+Standard_E2_v3,francecentral,France Central,Memory optimized,Ev3,2,16.0,0,x64,50,0.156,0.248,,,,
 Standard_E2_v3,germanywestcentral,Germany West Central,Memory optimized,Ev3,2,16.0,0,x64,50,0.152,0.244,,,0.11552,0.0836
 Standard_E2_v3,italynorth,Italy North,Memory optimized,Ev3,2,16.0,0,x64,50,0.148,0.24,,,0.10656,0.07696
 Standard_E2_v3,japaneast,Japan East,Memory optimized,Ev3,2,16.0,0,x64,50,0.16,0.252,,,0.1216,0.088
@@ -16328,7 +16328,7 @@ Standard_E32_v3,centralus,Central US,Memory optimized,Ev3,32,256.0,0,x64,800,2.3
 Standard_E32_v3,eastasia,East Asia,Memory optimized,Ev3,32,256.0,0,x64,800,2.672,4.144,,,2.03072,1.4696
 Standard_E32_v3,eastus,East US,Memory optimized,Ev3,32,256.0,0,x64,800,2.016,3.488,,,1.39104,0.94752
 Standard_E32_v3,eastus2,East US 2,Memory optimized,Ev3,32,256.0,0,x64,800,2.128,3.6,,,1.46832,1.00016
-Standard_E32_v3,francecentral,France Central,Memory optimized,Ev3,32,256.0,0,x64,800,2.496,3.968,,,1.89696,1.3728
+Standard_E32_v3,francecentral,France Central,Memory optimized,Ev3,32,256.0,0,x64,800,2.496,3.968,,,,
 Standard_E32_v3,germanywestcentral,Germany West Central,Memory optimized,Ev3,32,256.0,0,x64,800,2.432,3.904,,,1.84832,1.3376
 Standard_E32_v3,italynorth,Italy North,Memory optimized,Ev3,32,256.0,0,x64,800,2.368,3.84,,,1.70496,1.23136
 Standard_E32_v3,japaneast,Japan East,Memory optimized,Ev3,32,256.0,0,x64,800,2.56,4.032,,,1.9456,1.408
@@ -18192,7 +18192,7 @@ Standard_E4_v3,centralus,Central US,Memory optimized,Ev3,4,32.0,0,x64,100,0.292,
 Standard_E4_v3,eastasia,East Asia,Memory optimized,Ev3,4,32.0,0,x64,100,0.334,0.518,,,0.25384,0.1837
 Standard_E4_v3,eastus,East US,Memory optimized,Ev3,4,32.0,0,x64,100,0.252,0.436,,,0.17388,0.11844
 Standard_E4_v3,eastus2,East US 2,Memory optimized,Ev3,4,32.0,0,x64,100,0.266,0.45,,,0.18354,0.12502
-Standard_E4_v3,francecentral,France Central,Memory optimized,Ev3,4,32.0,0,x64,100,0.312,0.496,,,0.23712,0.1716
+Standard_E4_v3,francecentral,France Central,Memory optimized,Ev3,4,32.0,0,x64,100,0.312,0.496,,,,
 Standard_E4_v3,germanywestcentral,Germany West Central,Memory optimized,Ev3,4,32.0,0,x64,100,0.304,0.488,,,0.23104,0.1672
 Standard_E4_v3,italynorth,Italy North,Memory optimized,Ev3,4,32.0,0,x64,100,0.296,0.48,,,0.21312,0.15392
 Standard_E4_v3,japaneast,Japan East,Memory optimized,Ev3,4,32.0,0,x64,100,0.32,0.504,,,0.2432,0.176
@@ -20934,7 +20934,7 @@ Standard_E8_v3,centralus,Central US,Memory optimized,Ev3,8,64.0,0,x64,200,0.583,
 Standard_E8_v3,eastasia,East Asia,Memory optimized,Ev3,8,64.0,0,x64,200,0.668,1.036,,,0.50768,0.3674
 Standard_E8_v3,eastus,East US,Memory optimized,Ev3,8,64.0,0,x64,200,0.504,0.872,,,0.34776,0.23688
 Standard_E8_v3,eastus2,East US 2,Memory optimized,Ev3,8,64.0,0,x64,200,0.532,0.9,,,0.36708,0.25004
-Standard_E8_v3,francecentral,France Central,Memory optimized,Ev3,8,64.0,0,x64,200,0.624,0.992,,,0.47424,0.3432
+Standard_E8_v3,francecentral,France Central,Memory optimized,Ev3,8,64.0,0,x64,200,0.624,0.992,,,,
 Standard_E8_v3,germanywestcentral,Germany West Central,Memory optimized,Ev3,8,64.0,0,x64,200,0.608,0.976,,,0.46208,0.3344
 Standard_E8_v3,italynorth,Italy North,Memory optimized,Ev3,8,64.0,0,x64,200,0.592,0.96,,,0.42624,0.30784
 Standard_E8_v3,japaneast,Japan East,Memory optimized,Ev3,8,64.0,0,x64,200,0.64,1.008,,,0.4864,0.352
@@ -27709,48 +27709,48 @@ Standard_FX96ms_v2,uksouth,UK South,Compute optimized,FXmsv2,96,1832.0,0,x64,0,1
 Standard_FX96ms_v2,westeurope,West Europe,Compute optimized,FXmsv2,96,1832.0,0,x64,0,14.877,19.293,8.479909,4.016819,10.26513,5.20695
 Standard_FX96ms_v2,westus2,West US 2,Compute optimized,FXmsv2,96,1832.0,0,x64,0,10.626,15.042,6.056849,2.869026,7.33194,3.7191
 Standard_FX96ms_v2,westus3,West US 3,Compute optimized,FXmsv2,96,1832.0,0,x64,0,10.623,15.039,6.055251,2.868265,7.32987,3.71805
-Standard_G1,australiaeast,Australia East,Memory optimized,G,2,28.0,0,x64,384,0.638,0.708,,,0.48488,0.3509
-Standard_G1,canadacentral,Canada Central,Memory optimized,G,2,28.0,0,x64,384,0.484,0.537,,,0.36784,0.2662
+Standard_G1,australiaeast,Australia East,Memory optimized,G,2,28.0,0,x64,384,0.638,0.708,0.37637,0.242428,0.48488,0.3509
+Standard_G1,canadacentral,Canada Central,Memory optimized,G,2,28.0,0,x64,384,0.484,0.537,0.285616,0.183904,0.36784,0.2662
 Standard_G1,eastus,East US,Memory optimized,G,2,28.0,0,x64,384,0.55,0.61,,,,
-Standard_G1,eastus2,East US 2,Memory optimized,G,2,28.0,0,x64,384,0.55,0.61,,,0.3795,0.2585
-Standard_G1,japaneast,Japan East,Memory optimized,G,2,28.0,0,x64,384,0.576,0.641,,,0.43776,0.3168
-Standard_G1,southeastasia,Southeast Asia,Memory optimized,G,2,28.0,0,x64,384,0.66,0.73,,,0.5016,0.363
-Standard_G1,uksouth,UK South,Memory optimized,G,2,28.0,0,x64,384,0.439,0.544,,,0.33364,0.24145
-Standard_G1,westeurope,West Europe,Memory optimized,G,2,28.0,0,x64,384,0.7,0.77,,,0.532,0.385
-Standard_G1,westus2,West US 2,Memory optimized,G,2,28.0,0,x64,384,0.49,0.559,,,0.3381,0.2303
-Standard_G2,australiaeast,Australia East,Memory optimized,G,4,56.0,0,x64,768,1.276,1.415,,,0.96976,0.7018
-Standard_G2,canadacentral,Canada Central,Memory optimized,G,4,56.0,0,x64,768,0.968,1.074,,,0.73568,0.5324
+Standard_G1,eastus2,East US 2,Memory optimized,G,2,28.0,0,x64,384,0.55,0.61,0.324543,0.209018,0.3795,0.2585
+Standard_G1,japaneast,Japan East,Memory optimized,G,2,28.0,0,x64,384,0.576,0.641,0.33984,0.218874,0.43776,0.3168
+Standard_G1,southeastasia,Southeast Asia,Memory optimized,G,2,28.0,0,x64,384,0.66,0.73,0.389384,0.250799,0.5016,0.363
+Standard_G1,uksouth,UK South,Memory optimized,G,2,28.0,0,x64,384,0.439,0.544,0.259018,0.166819,0.33364,0.24145
+Standard_G1,westeurope,West Europe,Memory optimized,G,2,28.0,0,x64,384,0.7,0.77,0.413014,0.265982,0.532,0.385
+Standard_G1,westus2,West US 2,Memory optimized,G,2,28.0,0,x64,384,0.49,0.559,0.289155,0.186187,0.3381,0.2303
+Standard_G2,australiaeast,Australia East,Memory optimized,G,4,56.0,0,x64,768,1.276,1.415,0.752854,0.484893,0.96976,0.7018
+Standard_G2,canadacentral,Canada Central,Memory optimized,G,4,56.0,0,x64,768,0.968,1.074,0.571119,0.367846,0.73568,0.5324
 Standard_G2,eastus,East US,Memory optimized,G,4,56.0,0,x64,768,1.1,1.22,,,,
-Standard_G2,eastus2,East US 2,Memory optimized,G,4,56.0,0,x64,768,1.1,1.22,,,0.759,0.517
-Standard_G2,japaneast,Japan East,Memory optimized,G,4,56.0,0,x64,768,1.151,1.28,,,0.87476,0.63305
-Standard_G2,southeastasia,Southeast Asia,Memory optimized,G,4,56.0,0,x64,768,1.32,1.46,,,1.0032,0.726
-Standard_G2,uksouth,UK South,Memory optimized,G,4,56.0,0,x64,768,0.878,1.087,,,0.66728,0.4829
-Standard_G2,westeurope,West Europe,Memory optimized,G,4,56.0,0,x64,768,1.4,1.54,,,1.064,0.77
-Standard_G2,westus2,West US 2,Memory optimized,G,4,56.0,0,x64,768,0.981,1.119,,,0.67689,0.46107
-Standard_G3,australiaeast,Australia East,Memory optimized,G,8,112.0,0,x64,1536,2.552,2.83,,,1.93952,1.4036
-Standard_G3,canadacentral,Canada Central,Memory optimized,G,8,112.0,0,x64,1536,1.936,2.147,,,1.47136,1.0648
-Standard_G3,eastus2,East US 2,Memory optimized,G,8,112.0,0,x64,1536,2.2,2.44,,,1.518,1.034
-Standard_G3,japaneast,Japan East,Memory optimized,G,8,112.0,0,x64,1536,2.302,2.56,,,1.74952,1.2661
-Standard_G3,southeastasia,Southeast Asia,Memory optimized,G,8,112.0,0,x64,1536,2.64,2.92,,,2.0064,1.452
-Standard_G3,uksouth,UK South,Memory optimized,G,8,112.0,0,x64,1536,1.757,2.174,,,1.33532,0.96635
-Standard_G3,westeurope,West Europe,Memory optimized,G,8,112.0,0,x64,1536,2.8,3.08,,,2.128,1.54
-Standard_G3,westus2,West US 2,Memory optimized,G,8,112.0,0,x64,1536,1.961,2.238,,,1.35309,0.92167
-Standard_G4,australiaeast,Australia East,Memory optimized,G,16,224.0,0,x64,3072,5.104,5.661,,,3.87904,2.8072
-Standard_G4,canadacentral,Canada Central,Memory optimized,G,16,224.0,0,x64,3072,3.872,4.294,,,2.94272,2.1296
-Standard_G4,eastus2,East US 2,Memory optimized,G,16,224.0,0,x64,3072,4.4,4.88,,,3.036,2.068
-Standard_G4,japaneast,Japan East,Memory optimized,G,16,224.0,0,x64,3072,4.602,5.119,,,3.49752,2.5311
-Standard_G4,southeastasia,Southeast Asia,Memory optimized,G,16,224.0,0,x64,3072,5.28,5.84,,,4.0128,2.904
-Standard_G4,uksouth,UK South,Memory optimized,G,16,224.0,0,x64,3072,3.514,4.349,,,2.67064,1.9327
-Standard_G4,westeurope,West Europe,Memory optimized,G,16,224.0,0,x64,3072,5.6,6.16,,,4.256,3.08
-Standard_G4,westus2,West US 2,Memory optimized,G,16,224.0,0,x64,3072,3.922,4.475,,,2.70618,1.84334
-Standard_G5,australiaeast,Australia East,Memory optimized,G,32,448.0,0,x64,6144,10.208,11.322,,,7.75808,5.6144
-Standard_G5,canadacentral,Canada Central,Memory optimized,G,32,448.0,0,x64,6144,7.744,8.589,,,5.88544,4.2592
-Standard_G5,eastus2,East US 2,Memory optimized,G,32,448.0,0,x64,6144,7.82,8.78,,,5.3958,3.6754
-Standard_G5,japaneast,Japan East,Memory optimized,G,32,448.0,0,x64,6144,9.205,10.238,,,6.9958,5.06275
-Standard_G5,southeastasia,Southeast Asia,Memory optimized,G,32,448.0,0,x64,6144,9.39,10.54,,,7.1364,5.1645
-Standard_G5,uksouth,UK South,Memory optimized,G,32,448.0,0,x64,6144,7.027,8.698,,,5.34052,3.86485
-Standard_G5,westeurope,West Europe,Memory optimized,G,32,448.0,0,x64,6144,9.99,11.1,,,7.5924,5.4945
-Standard_G5,westus2,West US 2,Memory optimized,G,32,448.0,0,x64,6144,7.82,8.78,,,5.3958,3.6754
+Standard_G2,eastus2,East US 2,Memory optimized,G,4,56.0,0,x64,768,1.1,1.22,0.648973,0.417998,0.759,0.517
+Standard_G2,japaneast,Japan East,Memory optimized,G,4,56.0,0,x64,768,1.151,1.28,0.67911,0.437367,0.87476,0.63305
+Standard_G2,southeastasia,Southeast Asia,Memory optimized,G,4,56.0,0,x64,768,1.32,1.46,0.778767,0.501598,1.0032,0.726
+Standard_G2,uksouth,UK South,Memory optimized,G,4,56.0,0,x64,768,0.878,1.087,0.518037,0.333638,0.66728,0.4829
+Standard_G2,westeurope,West Europe,Memory optimized,G,4,56.0,0,x64,768,1.4,1.54,0.826027,0.532002,1.064,0.77
+Standard_G2,westus2,West US 2,Memory optimized,G,4,56.0,0,x64,768,0.981,1.119,0.578767,0.372793,0.67689,0.46107
+Standard_G3,australiaeast,Australia East,Memory optimized,G,8,112.0,0,x64,1536,2.552,2.83,1.505708,0.969749,1.93952,1.4036
+Standard_G3,canadacentral,Canada Central,Memory optimized,G,8,112.0,0,x64,1536,1.936,2.147,1.142237,0.735693,1.47136,1.0648
+Standard_G3,eastus2,East US 2,Memory optimized,G,8,112.0,0,x64,1536,2.2,2.44,1.297945,0.835997,1.518,1.034
+Standard_G3,japaneast,Japan East,Memory optimized,G,8,112.0,0,x64,1536,2.302,2.56,1.358219,0.874772,1.74952,1.2661
+Standard_G3,southeastasia,Southeast Asia,Memory optimized,G,8,112.0,0,x64,1536,2.64,2.92,1.557648,1.003196,2.0064,1.452
+Standard_G3,uksouth,UK South,Memory optimized,G,8,112.0,0,x64,1536,1.757,2.174,1.036644,0.667656,1.33532,0.96635
+Standard_G3,westeurope,West Europe,Memory optimized,G,8,112.0,0,x64,1536,2.8,3.08,1.652055,1.064003,2.128,1.54
+Standard_G3,westus2,West US 2,Memory optimized,G,8,112.0,0,x64,1536,1.961,2.238,1.156963,0.745167,1.35309,0.92167
+Standard_G4,australiaeast,Australia East,Memory optimized,G,16,224.0,0,x64,3072,5.104,5.661,3.011416,1.939536,3.87904,2.8072
+Standard_G4,canadacentral,Canada Central,Memory optimized,G,16,224.0,0,x64,3072,3.872,4.294,2.284475,1.471347,2.94272,2.1296
+Standard_G4,eastus2,East US 2,Memory optimized,G,16,224.0,0,x64,3072,4.4,4.88,2.596005,1.671994,3.036,2.068
+Standard_G4,japaneast,Japan East,Memory optimized,G,16,224.0,0,x64,3072,4.602,5.119,2.715183,1.748744,3.49752,2.5311
+Standard_G4,southeastasia,Southeast Asia,Memory optimized,G,16,224.0,0,x64,3072,5.28,5.84,3.115183,2.006393,4.0128,2.904
+Standard_G4,uksouth,UK South,Memory optimized,G,16,224.0,0,x64,3072,3.514,4.349,2.073288,1.335312,2.67064,1.9327
+Standard_G4,westeurope,West Europe,Memory optimized,G,16,224.0,0,x64,3072,5.6,6.16,3.303995,2.128006,4.256,3.08
+Standard_G4,westus2,West US 2,Memory optimized,G,16,224.0,0,x64,3072,3.922,4.475,2.313927,1.490373,2.70618,1.84334
+Standard_G5,australiaeast,Australia East,Memory optimized,G,32,448.0,0,x64,6144,10.208,11.322,6.022717,3.879033,7.75808,5.6144
+Standard_G5,canadacentral,Canada Central,Memory optimized,G,32,448.0,0,x64,6144,7.744,8.589,4.56895,2.942732,5.88544,4.2592
+Standard_G5,eastus2,East US 2,Memory optimized,G,32,448.0,0,x64,6144,7.82,8.78,4.613813,2.971613,5.3958,3.6754
+Standard_G5,japaneast,Japan East,Memory optimized,G,32,448.0,0,x64,6144,9.205,10.238,5.430936,3.497907,6.9958,5.06275
+Standard_G5,southeastasia,Southeast Asia,Memory optimized,G,32,448.0,0,x64,6144,9.39,10.54,5.540068,3.568189,7.1364,5.1645
+Standard_G5,uksouth,UK South,Memory optimized,G,32,448.0,0,x64,6144,7.027,8.698,4.14589,2.670244,5.34052,3.86485
+Standard_G5,westeurope,West Europe,Memory optimized,G,32,448.0,0,x64,6144,9.99,11.1,5.894064,3.796195,7.5924,5.4945
+Standard_G5,westus2,West US 2,Memory optimized,G,32,448.0,0,x64,6144,7.82,8.78,4.613813,2.971613,5.3958,3.6754
 Standard_GS1,australiaeast,Australia East,Memory optimized,GS,2,28.0,0,x64,56,0.638,0.708,,,0.48488,0.3509
 Standard_GS1,canadacentral,Canada Central,Memory optimized,GS,2,28.0,0,x64,56,0.484,0.537,,,0.36784,0.2662
 Standard_GS1,eastus,East US,Memory optimized,GS,2,28.0,0,x64,56,0.55,0.61,,,,
@@ -29634,16 +29634,16 @@ Standard_M128ds_v2,uksouth,UK South,Memory optimized,Mdsv2,128,2048.0,0,x64,4096
 Standard_M128ds_v2,westeurope,West Europe,Memory optimized,Mdsv2,128,2048.0,0,x64,4096,18.676,24.564,10.861986,5.244216,12.884572,6.534732
 Standard_M128ds_v2,westus2,West US 2,Memory optimized,Mdsv2,128,2048.0,0,x64,4096,13.34,19.228,7.758562,3.74589,9.203266,4.667666
 Standard_M128ds_v2,westus3,West US 3,Memory optimized,Mdsv2,128,2048.0,0,x64,4096,13.34,19.228,7.758562,3.74589,9.203266,4.667666
-Standard_M128lds_v4,eastus,East US,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,16.6436,22.5316,,,11.48242,5.823596
-Standard_M128lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,16.6436,22.5316,,,11.48242,5.823596
-Standard_M128lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,23.3017,29.1897,,,16.075843,8.153265
-Standard_M128lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,25.6318,31.5198,,,17.683379,8.968567
-Standard_M128lds_v4,westus2,West US 2,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,16.6436,22.5316,,,11.48242,5.823596
-Standard_M128ls_v4,eastus,East US,Memory optimized,Mlsv4,128,1946.0,0,x64,0,15.851054,21.739054,,,10.924404,5.540584
-Standard_M128ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,128,1946.0,0,x64,0,15.851054,21.739054,,,10.924404,5.540584
-Standard_M128ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,128,1946.0,0,x64,0,22.192055,28.080055,,,15.294564,7.75702
-Standard_M128ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,128,1946.0,0,x64,0,24.411261,30.299261,,,16.824021,8.532722
-Standard_M128ls_v4,westus2,West US 2,Memory optimized,Mlsv4,128,1946.0,0,x64,0,15.851054,21.739054,,,10.924404,5.540584
+Standard_M128lds_v4,eastus,East US,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,16.6436,22.5316,9.679909,4.673516,11.48242,5.823596
+Standard_M128lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,16.6436,22.5316,9.679909,4.673516,11.48242,5.823596
+Standard_M128lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,23.3017,29.1897,13.552283,6.543113,16.075843,8.153265
+Standard_M128lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,25.6318,31.5198,14.90742,7.197412,17.683379,8.968567
+Standard_M128lds_v4,westus2,West US 2,Memory optimized,Mldsv4,128,1946.0,0,x64,4400,16.6436,22.5316,9.679909,4.673516,11.48242,5.823596
+Standard_M128ls_v4,eastus,East US,Memory optimized,Mlsv4,128,1946.0,0,x64,0,15.834764,21.722764,9.209475,4.446385,10.924404,5.540584
+Standard_M128ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,128,1946.0,0,x64,0,15.834764,21.722764,9.209475,4.446385,10.924404,5.540584
+Standard_M128ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,128,1946.0,0,x64,0,22.169248,28.057248,12.893607,6.225114,15.294564,7.75702
+Standard_M128ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,128,1946.0,0,x64,0,24.386173,30.274173,14.182991,6.847641,16.824021,8.532722
+Standard_M128ls_v4,westus2,West US 2,Memory optimized,Mlsv4,128,1946.0,0,x64,0,15.834764,21.722764,9.209475,4.446385,10.924404,5.540584
 Standard_M128m,australiaeast,Australia East,Memory optimized,Mm,128,3892.0,0,x64,14336,38.6976,47.822,22.193836,10.796842,26.697474,13.54029
 Standard_M128m,brazilsouth,Brazil South,Memory optimized,Mm,128,3892.0,0,x64,14336,52.042,57.93,29.927511,14.559437,35.903776,18.209496
 Standard_M128m,canadacentral,Canada Central,Memory optimized,Mm,128,3892.0,0,x64,14336,29.3568,39.3954,16.836644,8.190677,20.253256,10.271944
@@ -29942,16 +29942,16 @@ Standard_M16bs_v3,uksouth,UK South,Memory optimized,Mbsv3,16,128.0,0,x64,0,1.75,
 Standard_M16bs_v3,westeurope,West Europe,Memory optimized,Mbsv3,16,128.0,0,x64,0,1.81,2.55,1.069977,0.634741,1.2308,0.7602
 Standard_M16bs_v3,westus2,West US 2,Memory optimized,Mbsv3,16,128.0,0,x64,0,1.4,2.13,0.823059,0.488242,0.952,0.588
 Standard_M16bs_v3,westus3,West US 3,Memory optimized,Mbsv3,16,128.0,0,x64,0,1.3952,2.1312,0.823059,0.488242,0.948736,0.585984
-Standard_M16lds_v4,eastus,East US,Memory optimized,Mldsv4,16,256.0,0,x64,550,2.1895,2.9255,,,1.510536,0.766106
-Standard_M16lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,16,256.0,0,x64,550,2.1895,2.9255,,,1.510536,0.766106
-Standard_M16lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,16,256.0,0,x64,550,3.0654,3.8014,,,2.114819,1.072583
-Standard_M16lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,16,256.0,0,x64,550,3.3719,4.1079,,,2.326274,1.179828
-Standard_M16lds_v4,westus2,West US 2,Memory optimized,Mldsv4,16,256.0,0,x64,550,2.1895,2.9255,,,1.510536,0.766106
-Standard_M16ls_v4,eastus,East US,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.085236,2.821236,,,1.438604,0.729624
-Standard_M16ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.085236,2.821236,,,1.438604,0.729624
-Standard_M16ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.919407,3.655407,,,2.014099,1.021501
-Standard_M16ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,16,256.0,0,x64,0,3.211347,3.947347,,,2.215509,1.123651
-Standard_M16ls_v4,westus2,West US 2,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.085236,2.821236,,,1.438604,0.729624
+Standard_M16lds_v4,eastus,East US,Memory optimized,Mldsv4,16,256.0,0,x64,550,2.1895,2.9255,1.273402,0.614802,1.510536,0.766106
+Standard_M16lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,16,256.0,0,x64,550,2.1895,2.9255,1.273402,0.614802,1.510536,0.766106
+Standard_M16lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,16,256.0,0,x64,550,3.0654,3.8014,1.782877,0.860769,2.114819,1.072583
+Standard_M16lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,16,256.0,0,x64,550,3.3719,4.1079,1.961073,0.946842,2.326274,1.179828
+Standard_M16lds_v4,westus2,West US 2,Memory optimized,Mldsv4,16,256.0,0,x64,550,2.1895,2.9255,1.273402,0.614802,1.510536,0.766106
+Standard_M16ls_v4,eastus,East US,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.085236,2.821236,1.212785,0.58554,1.438604,0.729624
+Standard_M16ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.085236,2.821236,1.212785,0.58554,1.438604,0.729624
+Standard_M16ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.919407,3.655407,1.697945,0.819787,2.014099,1.021501
+Standard_M16ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,16,256.0,0,x64,0,3.211348,3.947348,1.867694,0.90175,2.215509,1.123651
+Standard_M16ls_v4,westus2,West US 2,Memory optimized,Mlsv4,16,256.0,0,x64,0,2.085236,2.821236,1.212785,0.58554,1.438604,0.729624
 Standard_M16ms,australiaeast,Australia East,Memory optimized,Mms,16,437.5,0,x64,512,4.4559,5.5967,2.562443,1.246575,3.074125,1.559119
 Standard_M16ms,brazilsouth,Brazil South,Memory optimized,Mms,16,437.5,0,x64,512,5.992,6.728,3.446005,1.676446,4.133881,2.096601
 Standard_M16ms,canadacentral,Canada Central,Memory optimized,Mms,16,437.5,0,x64,512,3.3803,4.63518,1.94395,0.945662,2.332069,1.182767
@@ -30347,16 +30347,16 @@ Standard_M192is_v2,uksouth,UK South,Memory optimized,Misv2,192,2048.0,0,x64,0,19
 Standard_M192is_v2,westeurope,West Europe,Memory optimized,Misv2,192,2048.0,0,x64,0,21.856,30.688,,,15.078454,7.647414
 Standard_M192is_v2,westus2,West US 2,Memory optimized,Misv2,192,2048.0,0,x64,0,15.611,24.444,,,10.770029,5.462289
 Standard_M192is_v2,westus3,West US 3,Memory optimized,Misv2,192,2048.0,0,x64,0,15.611,24.444,,,10.770029,5.462289
-Standard_M192lds_v4,eastus,East US,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,26.274,35.106,,,18.126433,9.193273
-Standard_M192lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,26.274,35.106,,,18.126433,9.193273
-Standard_M192lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,36.7845,45.6165,,,25.377627,12.870897
-Standard_M192lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,40.463,49.295,,,27.915424,14.158004
-Standard_M192lds_v4,westus2,West US 2,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,26.274,35.106,,,18.126433,9.193273
-Standard_M192ls_v4,eastus,East US,Memory optimized,Mlsv4,192,3072.0,0,x64,0,25.022836,33.854836,,,17.263255,8.75549
-Standard_M192ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,192,3072.0,0,x64,0,25.022836,33.854836,,,17.263255,8.75549
-Standard_M192ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,192,3072.0,0,x64,0,35.032885,43.864885,,,24.169188,12.258007
-Standard_M192ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,192,3072.0,0,x64,0,38.536174,47.368174,,,26.586106,13.483807
-Standard_M192ls_v4,westus2,West US 2,Memory optimized,Mlsv4,192,3072.0,0,x64,0,25.022836,33.854836,,,17.263255,8.75549
+Standard_M192lds_v4,eastus,East US,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,26.274,35.106,15.280936,7.37774,18.126433,9.193273
+Standard_M192lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,26.274,35.106,15.280936,7.37774,18.126433,9.193273
+Standard_M192lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,36.7845,45.6165,21.393836,10.329072,25.377627,12.870897
+Standard_M192lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,40.463,49.295,23.533333,11.362024,27.915424,14.158004
+Standard_M192lds_v4,westus2,West US 2,Memory optimized,Mldsv4,192,3072.0,0,x64,6600,26.274,35.106,15.280936,7.37774,18.126433,9.193273
+Standard_M192ls_v4,eastus,East US,Memory optimized,Mlsv4,192,3072.0,0,x64,0,25.022836,33.854836,14.553311,7.026408,17.263255,8.75549
+Standard_M192ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,192,3072.0,0,x64,0,25.022836,33.854836,14.553311,7.026408,17.263255,8.75549
+Standard_M192ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,192,3072.0,0,x64,0,35.032886,43.864886,20.375114,9.837253,24.169188,12.258007
+Standard_M192ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,192,3072.0,0,x64,0,38.536174,47.368174,22.412671,10.820967,26.586106,13.483807
+Standard_M192ls_v4,westus2,West US 2,Memory optimized,Mlsv4,192,3072.0,0,x64,0,25.022836,33.854836,14.553311,7.026408,17.263255,8.75549
 Standard_M1pds_v4,australiaeast,Australia East,Memory optimized,Mpdsv4,1,16.0,0,Arm64,55,0.206,0.252,0.121347,0.078196,0.14008,0.09682
 Standard_M1pds_v4,brazilsouth,Brazil South,Memory optimized,Mpdsv4,1,16.0,0,Arm64,55,0.284,0.33,0.167466,0.107839,0.19312,0.13348
 Standard_M1pds_v4,canadacentral,Canada Central,Memory optimized,Mpdsv4,1,16.0,0,Arm64,55,0.17,0.216,0.100457,0.064688,0.1156,0.0799
@@ -30489,16 +30489,16 @@ Standard_M24s_v3,uksouth,UK South,Memory optimized,Msv3,24,480.0,0,x64,0,3.87,4.
 Standard_M24s_v3,westeurope,West Europe,Memory optimized,Msv3,24,480.0,0,x64,0,4.3,5.4,2.500913,1.207458,2.96657,1.50457
 Standard_M24s_v3,westus2,West US 2,Memory optimized,Msv3,24,480.0,0,x64,0,3.07,4.18,1.785502,0.862062,2.117993,1.074193
 Standard_M24s_v3,westus3,West US 3,Memory optimized,Msv3,24,480.0,0,x64,0,3.07,4.18,1.789954,0.860008,2.117993,1.074193
-Standard_M256lds_v4,eastus,East US,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,33.2872,45.0632,,,22.964839,11.647191
-Standard_M256lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,33.2872,45.0632,,,22.964839,11.647191
-Standard_M256lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,46.6033,58.3793,,,32.151617,16.306495
-Standard_M256lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,51.2636,63.0396,,,35.366758,17.937134
-Standard_M256lds_v4,westus2,West US 2,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,33.2872,45.0632,,,22.964839,11.647191
-Standard_M256ls_v4,eastus,East US,Memory optimized,Mlsv4,256,3892.0,0,x64,0,31.702109,43.478109,,,21.871285,11.092568
-Standard_M256ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,256,3892.0,0,x64,0,31.702109,43.478109,,,21.871285,11.092568
-Standard_M256ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,256,3892.0,0,x64,0,44.384111,56.160111,,,30.620599,15.530001
-Standard_M256ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,256,3892.0,0,x64,0,48.822522,60.598522,,,33.682659,17.083001
-Standard_M256ls_v4,westus2,West US 2,Memory optimized,Mlsv4,256,3892.0,0,x64,0,31.702109,43.478109,,,21.871285,11.092568
+Standard_M256lds_v4,eastus,East US,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,33.2872,45.0632,19.359817,9.347032,22.964839,11.647191
+Standard_M256lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,33.2872,45.0632,19.359817,9.347032,22.964839,11.647191
+Standard_M256lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,46.6033,58.3793,27.104452,13.086225,32.151617,16.306495
+Standard_M256lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,51.2636,63.0396,29.814954,14.394825,35.366758,17.937134
+Standard_M256lds_v4,westus2,West US 2,Memory optimized,Mldsv4,256,3892.0,0,x64,8800,33.2872,45.0632,19.359817,9.347032,22.964839,11.647191
+Standard_M256ls_v4,eastus,East US,Memory optimized,Mlsv4,256,3892.0,0,x64,0,31.702109,43.478109,18.4379,8.901941,21.871285,11.092568
+Standard_M256ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,256,3892.0,0,x64,0,31.702109,43.478109,18.4379,8.901941,21.871285,11.092568
+Standard_M256ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,256,3892.0,0,x64,0,44.384112,56.160112,25.813813,12.463052,30.620599,15.530001
+Standard_M256ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,256,3892.0,0,x64,0,48.822523,60.598523,28.395205,13.709361,33.682659,17.083001
+Standard_M256ls_v4,westus2,West US 2,Memory optimized,Mlsv4,256,3892.0,0,x64,0,31.702109,43.478109,18.4379,8.901941,21.871285,11.092568
 Standard_M2pds_v4,australiaeast,Australia East,Memory optimized,Mpdsv4,2,32.0,0,Arm64,110,0.412,0.504,0.242808,0.156393,0.28016,0.19364
 Standard_M2pds_v4,brazilsouth,Brazil South,Memory optimized,Mpdsv4,2,32.0,0,Arm64,110,0.568,0.66,0.334932,0.215677,0.38624,0.26696
 Standard_M2pds_v4,canadacentral,Canada Central,Memory optimized,Mpdsv4,2,32.0,0,Arm64,110,0.341,0.433,0.200913,0.129414,0.23188,0.16027
@@ -30659,11 +30659,11 @@ Standard_M32dms_v2,uksouth,UK South,Memory optimized,Mdmsv2,32,875.0,0,x64,1024,
 Standard_M32dms_v2,westeurope,West Europe,Memory optimized,Mdmsv2,32,875.0,0,x64,1024,8.604,10.076,5.004338,2.416134,5.9359,3.01054
 Standard_M32dms_v2,westus2,West US 2,Memory optimized,Mdmsv2,32,875.0,0,x64,1024,6.146,7.618,3.574543,1.725799,4.240125,2.150485
 Standard_M32dms_v2,westus3,West US 3,Memory optimized,Mdmsv2,32,875.0,0,x64,1024,6.146,7.618,3.574543,1.725799,4.240125,2.150485
-Standard_M32lds_v4,eastus,East US,Memory optimized,Mldsv4,32,480.0,0,x64,1100,4.1053,5.5773,,,2.832246,1.436444
-Standard_M32lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,32,480.0,0,x64,1100,4.1053,5.5773,,,2.832246,1.436444
-Standard_M32lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,32,480.0,0,x64,1100,5.7476,7.2196,,,3.965269,2.011085
-Standard_M32lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,32,480.0,0,x64,1100,6.3223,7.7943,,,4.361755,2.212173
-Standard_M32lds_v4,westus2,West US 2,Memory optimized,Mldsv4,32,480.0,0,x64,1100,4.1053,5.5773,,,2.832246,1.436444
+Standard_M32lds_v4,eastus,East US,Memory optimized,Mldsv4,32,480.0,0,x64,1100,4.1053,5.5773,2.387671,1.152778,2.832246,1.436444
+Standard_M32lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,32,480.0,0,x64,1100,4.1053,5.5773,2.387671,1.152778,2.832246,1.436444
+Standard_M32lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,32,480.0,0,x64,1100,5.7476,7.2196,3.342808,1.613927,3.965269,2.011085
+Standard_M32lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,32,480.0,0,x64,1100,6.3223,7.7943,3.677055,1.775304,4.361755,2.212173
+Standard_M32lds_v4,westus2,West US 2,Memory optimized,Mldsv4,32,480.0,0,x64,1100,4.1053,5.5773,2.387671,1.152778,2.832246,1.436444
 Standard_M32ls,australiaeast,Australia East,Memory optimized,Mls,32,256.0,0,x64,1024,3.4476,4.909,1.982648,0.964536,2.378499,1.206315
 Standard_M32ls,brazilsouth,Brazil South,Memory optimized,Mls,32,256.0,0,x64,1024,4.582435,6.054435,2.635274,1.282002,3.161422,1.603394
 Standard_M32ls,canadacentral,Canada Central,Memory optimized,Mls,32,256.0,0,x64,1024,3.1603,4.7795,1.817466,0.884132,2.180291,1.105789
@@ -30688,11 +30688,11 @@ Standard_M32ls,uksouth,UK South,Memory optimized,Mls,32,256.0,0,x64,1024,3.361,4
 Standard_M32ls,westeurope,West Europe,Memory optimized,Mls,32,256.0,0,x64,1024,3.4476,4.909,1.982648,0.964536,2.378499,1.206315
 Standard_M32ls,westus2,West US 2,Memory optimized,Mls,32,256.0,0,x64,1024,2.873,4.345,1.652283,0.803767,1.982083,1.005263
 Standard_M32ls,westus3,West US 3,Memory optimized,Mls,32,256.0,0,x64,1024,2.873,4.345,1.652283,0.803767,1.982083,1.005263
-Standard_M32ls_v4,eastus,East US,Memory optimized,Mlsv4,32,480.0,0,x64,0,3.909818,5.381818,,,2.877209,1.459249
-Standard_M32ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,32,480.0,0,x64,0,3.909818,5.381818,,,2.877209,1.459249
-Standard_M32ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,32,480.0,0,x64,0,5.473888,6.945888,,,4.028198,2.043001
-Standard_M32ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,32,480.0,0,x64,0,6.021277,7.493277,,,4.431018,2.247301
-Standard_M32ls_v4,westus2,West US 2,Memory optimized,Mlsv4,32,480.0,0,x64,0,3.909818,5.381818,,,2.877209,1.459249
+Standard_M32ls_v4,eastus,East US,Memory optimized,Mlsv4,32,480.0,0,x64,0,4.170473,5.642473,2.425571,1.171081,2.877209,1.459249
+Standard_M32ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,32,480.0,0,x64,0,4.170473,5.642473,2.425571,1.171081,2.877209,1.459249
+Standard_M32ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,32,480.0,0,x64,0,5.838814,7.310814,3.39589,1.639536,4.028198,2.043001
+Standard_M32ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,32,480.0,0,x64,0,6.422696,7.894696,3.735388,1.803501,4.431018,2.247301
+Standard_M32ls_v4,westus2,West US 2,Memory optimized,Mlsv4,32,480.0,0,x64,0,4.170473,5.642473,2.425571,1.171081,2.877209,1.459249
 Standard_M32ms,australiaeast,Australia East,Memory optimized,Mms,32,875.0,0,x64,1024,8.9117,11.1933,5.124886,2.493189,6.148182,3.118204
 Standard_M32ms,brazilsouth,Brazil South,Memory optimized,Mms,32,875.0,0,x64,1024,11.985,13.457,6.892009,3.352892,8.268451,4.193551
 Standard_M32ms,canadacentral,Canada Central,Memory optimized,Mms,32,875.0,0,x64,1024,6.7606,9.27036,3.887785,1.8914,4.664138,2.365534
@@ -31221,16 +31221,16 @@ Standard_M48ds_1_v3,uksouth,UK South,Memory optimized,Mds1v3,48,974.0,0,x64,400,
 Standard_M48ds_1_v3,westeurope,West Europe,Memory optimized,Mds1v3,48,974.0,0,x64,400,9.27,11.48,5.391438,2.603006,6.395373,3.243573
 Standard_M48ds_1_v3,westus2,West US 2,Memory optimized,Mds1v3,48,974.0,0,x64,400,6.62,8.83,3.850228,1.858904,4.567138,2.316338
 Standard_M48ds_1_v3,westus3,West US 3,Memory optimized,Mds1v3,48,974.0,0,x64,400,6.62,8.83,3.852055,1.859779,4.567138,2.316338
-Standard_M48lds_v4,eastus,East US,Memory optimized,Mldsv4,48,768.0,0,x64,1650,6.5685,8.7765,,,4.531608,2.298318
-Standard_M48lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,48,768.0,0,x64,1650,6.5685,8.7765,,,4.531608,2.298318
-Standard_M48lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,48,768.0,0,x64,1650,9.1961,11.4041,,,6.344389,3.217715
-Standard_M48lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,48,768.0,0,x64,1650,10.1157,12.3237,,,6.978821,3.539483
-Standard_M48lds_v4,westus2,West US 2,Memory optimized,Mldsv4,48,768.0,0,x64,1650,6.5685,8.7765,,,4.531608,2.298318
-Standard_M48ls_v4,eastus,East US,Memory optimized,Mlsv4,48,768.0,0,x64,0,6.255709,8.463709,,,4.315814,2.188873
-Standard_M48ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,48,768.0,0,x64,0,6.255709,8.463709,,,4.315814,2.188873
-Standard_M48ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,48,768.0,0,x64,0,8.758221,10.966221,,,6.042297,3.064502
-Standard_M48ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,48,768.0,0,x64,0,9.634043,11.842043,,,6.646527,3.370952
-Standard_M48ls_v4,westus2,West US 2,Memory optimized,Mlsv4,48,768.0,0,x64,0,6.255709,8.463709,,,4.315814,2.188873
+Standard_M48lds_v4,eastus,East US,Memory optimized,Mldsv4,48,768.0,0,x64,1650,6.5685,8.7765,3.820205,1.844444,4.531608,2.298318
+Standard_M48lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,48,768.0,0,x64,1650,6.5685,8.7765,3.820205,1.844444,4.531608,2.298318
+Standard_M48lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,48,768.0,0,x64,1650,9.1961,11.4041,5.348402,2.582268,6.344389,3.217715
+Standard_M48lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,48,768.0,0,x64,1650,10.1157,12.3237,5.883333,2.840487,6.978821,3.539483
+Standard_M48lds_v4,westus2,West US 2,Memory optimized,Mldsv4,48,768.0,0,x64,1650,6.5685,8.7765,3.820205,1.844444,4.531608,2.298318
+Standard_M48ls_v4,eastus,East US,Memory optimized,Mlsv4,48,768.0,0,x64,0,6.255709,8.463709,3.638356,1.756621,4.315814,2.188873
+Standard_M48ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,48,768.0,0,x64,0,6.255709,8.463709,3.638356,1.756621,4.315814,2.188873
+Standard_M48ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,48,768.0,0,x64,0,8.758221,10.966221,5.093836,2.459323,6.042297,3.064502
+Standard_M48ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,48,768.0,0,x64,0,9.634044,11.842044,5.603196,2.705251,6.646527,3.370952
+Standard_M48ls_v4,westus2,West US 2,Memory optimized,Mlsv4,48,768.0,0,x64,0,6.255709,8.463709,3.638356,1.756621,4.315814,2.188873
 Standard_M48pds_v4,australiaeast,Australia East,Memory optimized,Mpdsv4,48,768.0,0,Arm64,2640,9.876,12.084,5.826941,3.752968,6.71568,4.64172
 Standard_M48pds_v4,brazilsouth,Brazil South,Memory optimized,Mpdsv4,48,768.0,0,Arm64,2640,13.622,15.83,8.037215,5.176522,9.26296,6.40234
 Standard_M48pds_v4,canadacentral,Canada Central,Memory optimized,Mpdsv4,48,768.0,0,Arm64,2640,8.173,10.381,4.822374,3.105898,5.55764,3.84131
@@ -31584,11 +31584,11 @@ Standard_M64ds_v2,uksouth,UK South,Memory optimized,Mdsv2,64,1024.0,0,x64,2048,8
 Standard_M64ds_v2,westeurope,West Europe,Memory optimized,Mdsv2,64,1024.0,0,x64,2048,9.337,12.281,5.430137,2.621728,6.441596,3.267016
 Standard_M64ds_v2,westus2,West US 2,Memory optimized,Mdsv2,64,1024.0,0,x64,2048,6.669,9.613,3.878653,1.872641,4.600943,2.333483
 Standard_M64ds_v2,westus3,West US 3,Memory optimized,Mdsv2,64,1024.0,0,x64,2048,6.669,9.613,3.878653,1.872641,4.600943,2.333483
-Standard_M64lds_v4,eastus,East US,Memory optimized,Mldsv4,64,974.0,0,x64,2200,8.3304,11.2744,,,5.747143,2.914807
-Standard_M64lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,64,974.0,0,x64,2200,8.3304,11.2744,,,5.747143,2.914807
-Standard_M64lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,64,974.0,0,x64,2200,11.6628,14.6068,,,8.046166,4.080814
-Standard_M64lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,64,974.0,0,x64,2200,12.8291,15.7731,,,8.850796,4.488902
-Standard_M64lds_v4,westus2,West US 2,Memory optimized,Mldsv4,64,974.0,0,x64,2200,8.3304,11.2744,,,5.747143,2.914807
+Standard_M64lds_v4,eastus,East US,Memory optimized,Mldsv4,64,974.0,0,x64,2200,8.3304,11.2744,4.844977,2.339193,5.747143,2.914807
+Standard_M64lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,64,974.0,0,x64,2200,8.3304,11.2744,4.844977,2.339193,5.747143,2.914807
+Standard_M64lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,64,974.0,0,x64,2200,11.6628,14.6068,6.783105,3.274924,8.046166,4.080814
+Standard_M64lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,64,974.0,0,x64,2200,12.8291,15.7731,7.461416,3.602397,8.850796,4.488902
+Standard_M64lds_v4,westus2,West US 2,Memory optimized,Mldsv4,64,974.0,0,x64,2200,8.3304,11.2744,4.844977,2.339193,5.747143,2.914807
 Standard_M64ls,australiaeast,Australia East,Memory optimized,Mls,64,512.0,0,x64,2048,6.498,9.442,3.736872,1.817922,4.48297,2.27365
 Standard_M64ls,brazilsouth,Brazil South,Memory optimized,Mls,64,512.0,0,x64,2048,8.636925,11.580925,4.966781,2.416324,5.958615,3.02206
 Standard_M64ls,canadacentral,Canada Central,Memory optimized,Mls,64,512.0,0,x64,2048,5.9565,9.1949,3.425457,1.666438,4.109389,2.084179
@@ -31613,11 +31613,11 @@ Standard_M64ls,uksouth,UK South,Memory optimized,Mls,64,512.0,0,x64,2048,6.33555
 Standard_M64ls,westeurope,West Europe,Memory optimized,Mls,64,512.0,0,x64,2048,6.498,9.442,3.736872,1.817922,4.48297,2.27365
 Standard_M64ls,westus2,West US 2,Memory optimized,Mls,64,512.0,0,x64,2048,5.415,8.359,3.114041,1.514954,3.735809,1.894708
 Standard_M64ls,westus3,West US 3,Memory optimized,Mls,64,512.0,0,x64,2048,5.415,8.359,3.114041,1.514954,3.735809,1.894708
-Standard_M64ls_v4,eastus,East US,Memory optimized,Mlsv4,64,974.0,0,x64,0,7.933672,10.877672,,,5.754418,2.918497
-Standard_M64ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,64,974.0,0,x64,0,7.933672,10.877672,,,5.754418,2.918497
-Standard_M64ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,64,974.0,0,x64,0,11.107431,14.051431,,,8.056396,4.086002
-Standard_M64ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,64,974.0,0,x64,0,12.218175,15.162175,,,8.862035,4.494602
-Standard_M64ls_v4,westus2,West US 2,Memory optimized,Mlsv4,64,974.0,0,x64,0,7.933672,10.877672,,,5.754418,2.918497
+Standard_M64ls_v4,eastus,East US,Memory optimized,Mlsv4,64,974.0,0,x64,0,8.340945,11.284945,4.851142,2.342123,5.754418,2.918497
+Standard_M64ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,64,974.0,0,x64,0,8.340945,11.284945,4.851142,2.342123,5.754418,2.918497
+Standard_M64ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,64,974.0,0,x64,0,11.677629,14.621629,6.791667,3.279072,8.056396,4.086002
+Standard_M64ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,64,974.0,0,x64,0,12.845391,15.789391,7.47089,3.607002,8.862035,4.494602
+Standard_M64ls_v4,westus2,West US 2,Memory optimized,Mlsv4,64,974.0,0,x64,0,8.340945,11.284945,4.851142,2.342123,5.754418,2.918497
 Standard_M64m,australiaeast,Australia East,Memory optimized,Mm,64,1792.0,0,x64,7168,14.989,19.55,8.597032,4.182306,10.340911,5.244651
 Standard_M64m,brazilsouth,Brazil South,Memory optimized,Mm,64,1792.0,0,x64,7168,20.158,23.102,11.592237,5.639498,13.907004,7.053284
 Standard_M64m,canadacentral,Canada Central,Memory optimized,Mm,64,1792.0,0,x64,7168,11.3707,16.39,6.521233,3.172489,7.844646,3.978608
@@ -32146,16 +32146,16 @@ Standard_M96ds_2_v3,uksouth,UK South,Memory optimized,Mds2v3,96,1946.0,0,x64,400
 Standard_M96ds_2_v3,westeurope,West Europe,Memory optimized,Mds2v3,96,1946.0,0,x64,400,18.53,22.94,10.777055,5.203234,12.783847,6.483647
 Standard_M96ds_2_v3,westus2,West US 2,Memory optimized,Mds2v3,96,1946.0,0,x64,400,13.23,17.65,7.694521,3.714992,9.127377,4.629177
 Standard_M96ds_2_v3,westus3,West US 3,Memory optimized,Mds2v3,96,1946.0,0,x64,400,13.23,17.65,7.696233,3.715753,9.127377,4.629177
-Standard_M96lds_v4,eastus,East US,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,13.137,17.553,,,9.063216,4.596636
-Standard_M96lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,13.137,17.553,,,9.063216,4.596636
-Standard_M96lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,18.3923,22.8083,,,12.688848,6.435466
-Standard_M96lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,20.2315,24.6475,,,13.957712,7.079002
-Standard_M96lds_v4,westus2,West US 2,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,13.137,17.553,,,9.063216,4.596636
-Standard_M96ls_v4,eastus,East US,Memory optimized,Mlsv4,96,1536.0,0,x64,0,12.511418,16.927418,,,8.631627,4.377745
-Standard_M96ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,96,1536.0,0,x64,0,12.511418,16.927418,,,8.631627,4.377745
-Standard_M96ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,96,1536.0,0,x64,0,17.516442,21.932442,,,12.084594,6.129003
-Standard_M96ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,96,1536.0,0,x64,0,19.268087,23.684087,,,13.293053,6.741904
-Standard_M96ls_v4,westus2,West US 2,Memory optimized,Mlsv4,96,1536.0,0,x64,0,12.511418,16.927418,,,8.631627,4.377745
+Standard_M96lds_v4,eastus,East US,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,13.137,17.553,7.640525,3.688851,9.063216,4.596636
+Standard_M96lds_v4,eastus2,East US 2,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,13.137,17.553,7.640525,3.688851,9.063216,4.596636
+Standard_M96lds_v4,germanywestcentral,Germany West Central,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,18.3923,22.8083,10.696918,5.164574,12.688848,6.435466
+Standard_M96lds_v4,westeurope,West Europe,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,20.2315,24.6475,11.766667,5.681012,13.957712,7.079002
+Standard_M96lds_v4,westus2,West US 2,Memory optimized,Mldsv4,96,1536.0,0,x64,3300,13.137,17.553,7.640525,3.688851,9.063216,4.596636
+Standard_M96ls_v4,eastus,East US,Memory optimized,Mlsv4,96,1536.0,0,x64,0,12.511418,16.927418,7.276598,3.513204,8.631627,4.377745
+Standard_M96ls_v4,eastus2,East US 2,Memory optimized,Mlsv4,96,1536.0,0,x64,0,12.511418,16.927418,7.276598,3.513204,8.631627,4.377745
+Standard_M96ls_v4,germanywestcentral,Germany West Central,Memory optimized,Mlsv4,96,1536.0,0,x64,0,17.516443,21.932443,10.187557,4.918607,12.084594,6.129003
+Standard_M96ls_v4,westeurope,West Europe,Memory optimized,Mlsv4,96,1536.0,0,x64,0,19.268087,23.684087,11.206279,5.410464,13.293053,6.741904
+Standard_M96ls_v4,westus2,West US 2,Memory optimized,Mlsv4,96,1536.0,0,x64,0,12.511418,16.927418,7.276598,3.513204,8.631627,4.377745
 Standard_M96s_1_v3,australiaeast,Australia East,Memory optimized,Ms1v3,96,974.0,0,x64,0,11.194112,15.610112,6.510502,3.143303,7.722818,3.91682
 Standard_M96s_1_v3,brazilsouth,Brazil South,Memory optimized,Ms1v3,96,974.0,0,x64,0,18.213,22.629,10.592694,5.114231,12.565149,6.372729
 Standard_M96s_1_v3,canadacentral,Canada Central,Memory optimized,Ms1v3,96,974.0,0,x64,0,10.2741,14.6901,5.975457,2.88497,7.088102,3.594908
@@ -32377,6 +32377,44 @@ Standard_NC288lds_xl_RTXPRO6000BSE_v6,westus3,West US 3,GPU,NCldsxlRTXPRO6000BSE
 Standard_NC32ads_A10_v4,southcentralus,South Central US,GPU,NCadsA10v4,32,400.0,2,x64,2880,5.28,6.752,3.27363,2.111986,4.395072,3.257232
 Standard_NC32ads_A10_v4,westeurope,West Europe,GPU,NCadsA10v4,32,400.0,2,x64,2880,5.72,7.192,3.546347,2.288014,4.761328,3.528668
 Standard_NC32ads_A10_v4,westus3,West US 3,GPU,NCadsA10v4,32,400.0,2,x64,2880,4.4,5.872,2.727968,1.760008,3.66256,2.71436
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,australiaeast,Australia East,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,24.071,39.527,15.405137,10.591058,20.21964,14.92402
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,centralindia,Central India,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,23.226,38.682,14.864612,10.219444,19.50984,14.40012
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,centralus,Central US,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,16.59,32.046,10.61758,7.299581,13.9356,10.2858
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,eastus,East US,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,16.59,32.046,10.61758,7.299581,13.9356,10.2858
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,eastus2,East US 2,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,16.59,32.046,10.61758,7.299581,13.9356,10.2858
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,francecentral,France Central,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,20.753,36.209,13.281621,9.131126,17.43252,12.86686
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,germanywestcentral,Germany West Central,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,21.567,37.023,13.802854,9.48946,18.11628,13.37154
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,japaneast,Japan East,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,24.071,39.527,15.405137,10.591058,20.21964,14.92402
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,koreacentral,Korea Central,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,22.396,37.852,14.33379,9.854452,18.81264,13.88552
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,northeurope,North Europe,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,23.724,39.18,15.183105,10.438432,19.92816,14.70888
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,southcentralus,South Central US,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,19.908,35.364,12.741096,8.759513,16.72272,12.34296
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,southeastasia,Southeast Asia,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,23.226,38.682,14.864612,10.219444,19.50984,14.40012
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,swedencentral,Sweden Central,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,21.567,37.023,13.802854,9.48946,18.11628,13.37154
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,switzerlandnorth,Switzerland North,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,23.724,39.18,15.183105,10.438432,19.92816,14.70888
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,uaenorth,UAE North,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,23.739,39.195,15.192808,10.445053,19.94076,14.71818
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,uksouth,UK South,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,20.753,36.209,13.281621,9.131126,17.43252,12.86686
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,westeurope,West Europe,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,23.724,39.18,15.183105,10.438432,19.92816,14.70888
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,westus2,West US 2,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,16.59,32.046,10.61758,7.299581,13.9356,10.2858
+Standard_NC336ds_xl_RTXPRO6000BSE_v6,westus3,West US 3,GPU,NCdsxlRTXPRO6000BSEv6,336,1284.0,2,x64,2048,16.59,32.046,10.61758,7.299581,13.9356,10.2858
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,australiaeast,Australia East,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,20.748,36.204,13.278767,9.12911,17.42832,12.86376
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,centralindia,Central India,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,20.02,35.476,12.812785,8.80879,16.8168,12.4124
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,centralus,Central US,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,14.3,29.756,9.152055,6.292009,12.012,8.866
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,eastus,East US,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,14.3,29.756,9.152055,6.292009,12.012,8.866
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,eastus2,East US 2,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,14.3,29.756,9.152055,6.292009,12.012,8.866
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,francecentral,France Central,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,17.888,33.344,11.448288,7.870738,15.02592,11.09056
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,germanywestcentral,Germany West Central,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,18.59,34.046,11.897603,8.179604,15.6156,11.5258
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,japaneast,Japan East,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,20.748,36.204,13.278767,9.12911,17.42832,12.86376
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,koreacentral,Korea Central,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,19.305,34.761,12.355251,8.494216,16.2162,11.9691
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,northeurope,North Europe,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,18.59,34.046,11.897603,8.179604,15.6156,11.5258
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,southcentralus,South Central US,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,17.16,32.616,10.98242,7.550419,14.4144,10.6392
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,southeastasia,Southeast Asia,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,20.02,35.476,12.812785,8.80879,16.8168,12.4124
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,swedencentral,Sweden Central,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,18.59,34.046,11.897603,8.179604,15.6156,11.5258
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,switzerlandnorth,Switzerland North,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,20.449,35.905,13.087329,8.997565,17.17716,12.67838
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,uaenorth,UAE North,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,20.462,35.918,13.095662,9.003272,17.18808,12.68644
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,uksouth,UK South,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,17.888,33.344,11.448288,7.870738,15.02592,11.09056
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,westeurope,West Europe,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,20.449,35.905,13.087329,8.997565,17.17716,12.67838
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,westus2,West US 2,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,14.3,29.756,9.152055,6.292009,12.012,8.866
+Standard_NC336lds_xl_RTXPRO6000BSE_v6,westus3,West US 3,GPU,NCldsxlRTXPRO6000BSEv6,336,648.0,2,x64,2048,14.3,29.756,9.152055,6.292009,12.012,8.866
 Standard_NC36ds_xl_RTXPRO6000BSE_v6,australiaeast,Australia East,GPU,NCdsxlRTXPRO6000BSEv6,36,132.0,1,x64,256,2.092,3.748,1.338927,0.92051,1.75728,1.29704
 Standard_NC36ds_xl_RTXPRO6000BSE_v6,centralindia,Central India,GPU,NCdsxlRTXPRO6000BSEv6,36,132.0,1,x64,256,2.019,3.675,1.291895,0.888204,1.69596,1.25178
 Standard_NC36ds_xl_RTXPRO6000BSE_v6,centralus,Central US,GPU,NCdsxlRTXPRO6000BSEv6,36,132.0,1,x64,256,1.442,3.098,0.922831,0.634437,1.21128,0.89404
