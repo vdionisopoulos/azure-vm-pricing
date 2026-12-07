@@ -61,6 +61,14 @@ These are list prices before taxes and any negotiated discount (EA, MCA, CSP). N
 
 Then ask things like *"cheapest 8 vCPU / 32 GB VM in West Europe"* or *"compare D4s_v5 and D4as_v6 on a 3-year reservation"*. See [`mcp/README.md`](mcp/README.md).
 
+### Remote server (Azure, AWS and Google Cloud)
+
+The hosted server at `https://cld2day.com/mcp` adds AWS, Google Cloud and AKS/EKS/GKE cluster pricing. No sign-in.
+
+- **Gemini CLI:** `gemini extensions install https://github.com/vdionisopoulos/azure-vm-pricing`
+- **Gemini app (gemini.google.com):** Settings → Connected Apps → Add a custom app, then paste `https://cld2day.com/mcp`.
+- **Other clients:** see [cld2day.com/tools/azure-vm/mcp](https://cld2day.com/tools/azure-vm/mcp).
+
 ## License
 
 - **Data** (`data/`): [CC BY 4.0](LICENSE-DATA). Please credit **cld2day.com** with a link to <https://cld2day.com/tools/azure-vm>.
