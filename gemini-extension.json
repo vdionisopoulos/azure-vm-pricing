@@ -1,0 +1,12 @@
+{
+  "name": "cld2day-cloud-pricing",
+  "version": "1.0.0",
+  "description": "Azure, AWS and Google Cloud VM and Kubernetes (AKS, EKS, GKE) prices and sizing from cld2day.com, refreshed weekly from the providers' public price APIs. Read-only, no sign-in.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cld2day": {
+      "httpUrl": "https://cld2day.com/mcp",
+      "timeout": 60000
+    }
+  }
+}
